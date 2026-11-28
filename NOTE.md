@@ -342,7 +342,11 @@ orders 8mn′ and 16mn′ with 3 | n′ odd, Types V–VI contain SL(2,5)):
   C3 ⋊ Q16 with kernel Q8 (order 48);
 * Type III: SL(2,3) (order 24); Type IV: the binary octahedral group O* (order 48).
 (code/classify66.py enumerates all parameter tuples; code/groups66.py builds every group from a free
-representation and checks freeness and the order statistics below.)
+representation and checks freeness and the order statistics below.) Independent cross-check (GAP 4.16.1,
+SmallGroups; code/fpf66.g, run_fpf66_gap.out): among all groups of order ≤ 66, the non-cyclic ones with a
+fixed-point-free complex irreducible character (tested by Σ_k χ(g^k) = 0 for all g ≠ 1; a representation is free
+iff all its constituents are) are exactly these 30 groups, with the same order statistics; GAP also confirms that
+SL(2,3) and C3 ⋊ Q16 (SmallGroup(48,18)) have a unique free irreducible and O* (SmallGroup(48,28)) exactly two.
 
 **Theorem D.** Let Γ be non-cyclic of order ≤ 66 acting freely on S^{2n−1}. If S^{2n−1}/ρ(Γ) is isospectral to a
 non-isometric spherical space form, then there is an isospectral non-isometric pair of lens spaces of dimension
