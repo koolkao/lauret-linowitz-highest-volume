@@ -1,0 +1,9 @@
+rc=0 time=8s
+'Staircase.staircase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Staircase.sum_pow_mul_c' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TypeIArith.units_pm_one_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TypeIArith.crt_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TypeIArith.coprime_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TypeIArith.order_not_dvd' depends on axioms: [propext, Quot.sound]
+'TheoremB.two_ord_add_one_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoremB.order_bound' depends on axioms: [propext]

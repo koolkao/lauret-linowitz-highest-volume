@@ -16,7 +16,7 @@ abstract: >-
   (unconditionally except possibly n > e^998000; under GRH for all odd n), and for even n outside four classes mod
   3960. Paper proofs with computer checks; referees Fable and Gemini 4 Neon (correct with fixes, applied).
   Text and code written by Claude Code agents directed by the author, who is responsible for the work.
-version: 0.2.1
+version: 0.2.2
 date-released: 2026-11-28
 license: Apache-2.0
 repository-code: "https://github.com/koolkao/lauret-linowitz-highest-volume"
