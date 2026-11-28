@@ -1,0 +1,2 @@
+'Staircase.staircase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Staircase.sum_pow_mul_c' depends on axioms: [propext, Classical.choice, Quot.sound]

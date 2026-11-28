@@ -1,0 +1,20 @@
+{
+  "title": "Highest-volume isospectral spherical space forms: the Lauret–Linowitz conjecture for n ≤ 1439 and for odd n (preliminary)",
+  "upload_type": "software",
+  "version": "0.1.0",
+  "creators": [
+    {
+      "name": "Kao, Ming-Chih",
+      "affiliation": "Stanford University"
+    }
+  ],
+  "description": "Partial resolution of the Lauret–Linowitz conjecture (New York J. Math. 2024; Álzaga–Lauret, Rev. Un. Mat. Argentina 69 (2026)): the largest-volume isospectral non-isometric pairs of (2n−1)-dimensional spherical space forms are lens spaces. Theorem A: explicit staircase pairs of isospectral non-isometric lens spaces of every prime order q ≥ 11 in every residue class of n mod (q−1)/2 except 0 and −1 (the classes of their Question 4.10, still open); the core trace identity is Lean-checked (Lean v4.33.1, Mathlib 0df444a). Theorem B: for odd n, every non-cyclic group acting freely and orthogonally on S^{2n−1} has order ≥ (2p+1)p², p the least prime factor of n. Theorem C: the conjecture holds for all 3 ≤ n ≤ 1439 (new: n = 144 and n = 935), for every odd n except possibly some n > e^998000, for every odd n under GRH, and for every even n outside n ≡ 0, 1440, 1584, 3024 (mod 3960). Preliminary: paper proofs with computer checks; referees Fable and Gemini 4 Neon (correct with fixes, applied). Text and code written by Claude Code agents directed by the author, who is responsible for the work.",
+  "license": "Apache-2.0",
+  "keywords": [
+    "spherical space forms",
+    "lens spaces",
+    "isospectral manifolds",
+    "Laplace spectrum",
+    "cyclotomic fields"
+  ]
+}

@@ -1,0 +1,5 @@
+q=17 k=8 D=8 coll=0 irreducible=0 gap=7.3e-03 []
+q=17 k=8 D=9 coll=0 irreducible=0 gap=2.1e-02 []
+q=17 k=8 D=10 coll=46 irreducible=26 gap=1.9e-02 [((2, 2, 0, 2, 1, 0, 0, 3), (2, 2, 0, 2, 0, 1, 0, 3)), ((1, 0, 2, 0, 2, 2, 3, 0), (2, 2, 0, 3, 0, 1, 0, 2)), ((2, 2, 0, 3, 0, 1, 0, 2), (3, 2, 0, 2, 1, 0, 0, 2))]
+q=17 k=8 D=11 coll=77 irreducible=0 gap=5.2e-03 []
+q=17 k=8 D=12 coll=183 irreducible=0 gap=4.9e-03 []
