@@ -1,0 +1,4 @@
+L_p verified for all primes 3<=p< 1000000 ; max t = (99, 841927)
+floor(log10 M(1201)) = 65  360360 | M: True
+primorial(<10^6) > 2^1440000: True; bit length 1440509
+M(1201) > 10^65: True

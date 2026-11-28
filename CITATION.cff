@@ -11,11 +11,11 @@ abstract: >-
   (2n-1)-dimensional spherical space forms are lens spaces. Theorem A: explicit staircase pairs of isospectral
   lens spaces of every prime order q >= 11 in every residue class of n mod (q-1)/2 except 0 and -1 (core identity
   Lean-checked). Theorem B: for odd n, non-cyclic groups acting freely on S^(2n-1) have order >= (2p+1)p^2, p the
-  least prime of n. Theorem C: the conjecture holds for all 3 <= n <= 1439 (new: n = 144, 935), for odd n
+  least prime of n. Theorem C: the conjecture holds for all 3 <= n <= 1439 (new: n = 144; n = 935 via Theorem B plus the authors' search), for odd n
   (unconditionally except possibly n > e^998000; under GRH for all odd n), and for even n outside four classes mod
   3960. Paper proofs with computer checks; referees Fable and Gemini 4 Neon (correct with fixes, applied).
   Text and code written by Claude Code agents directed by the author, who is responsible for the work.
-version: 0.1.0
+version: 0.1.2
 date-released: 2026-11-28
 license: Apache-2.0
 repository-code: "https://github.com/koolkao/lauret-linowitz-highest-volume"
