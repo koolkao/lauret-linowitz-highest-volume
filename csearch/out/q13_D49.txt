@@ -1,0 +1,1 @@
+SUMMARY q=13 k=6 D=49 Dmodk=1 classes=241701 collisions=0  (index j <-> class 2^j mod q: 1 2 4 5 3 6)

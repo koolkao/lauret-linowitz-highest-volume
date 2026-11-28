@@ -1,12 +1,13 @@
 cff-version: 1.2.0
 message: "If you use this result, please cite it as below."
-title: "Highest-volume isospectral spherical space forms: the Lauret-Linowitz conjecture for n <= 1439 and for odd n (preliminary)"
+title: "Highest-volume isospectral spherical space forms: a proof of the Lauret-Linowitz conjecture and a positive answer to Lauret-Linowitz Question 4.10 (preliminary)"
 authors:
   - family-names: Kao
     given-names: Ming-Chih
     affiliation: Stanford University
 type: software
 abstract: >-
+  v0.2.0: positive answer to Lauret-Linowitz Question 4.10 (an order-50 lens pair at n = 19); the residue 0 is not rigid (order 23, n = 22); non-cyclic groups of order <= 66 never carry highest-volume isospectral pairs; the conjecture holds for every even n, and with Theorem B for every n >= 3.
   Partial resolution of the Lauret-Linowitz conjecture that the largest-volume isospectral non-isometric pairs of
   (2n-1)-dimensional spherical space forms are lens spaces. Theorem A: explicit staircase pairs of isospectral
   lens spaces of every prime order q >= 11 in every residue class of n mod (q-1)/2 except 0 and -1 (core identity
@@ -15,7 +16,7 @@ abstract: >-
   (unconditionally except possibly n > e^998000; under GRH for all odd n), and for even n outside four classes mod
   3960. Paper proofs with computer checks; referees Fable and Gemini 4 Neon (correct with fixes, applied).
   Text and code written by Claude Code agents directed by the author, who is responsible for the work.
-version: 0.1.2
+version: 0.2.0
 date-released: 2026-11-28
 license: Apache-2.0
 repository-code: "https://github.com/koolkao/lauret-linowitz-highest-volume"

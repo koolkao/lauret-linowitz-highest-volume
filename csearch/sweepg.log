@@ -1,0 +1,755 @@
+SUMMARY q=15 k=4 D=4 Dmodk=0 levels=2 orbits=9 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=5 Dmodk=1 levels=2 orbits=13 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=8 Dmodk=0 levels=2 orbits=33 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=9 Dmodk=1 levels=2 orbits=41 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=12 Dmodk=0 levels=2 orbits=73 collisions=0 classes: 1 2 4 7 time=1s
+SUMMARY q=15 k=4 D=13 Dmodk=1 levels=2 orbits=85 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=16 Dmodk=0 levels=2 orbits=129 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=17 Dmodk=1 levels=2 orbits=145 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=20 Dmodk=0 levels=2 orbits=201 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=21 Dmodk=1 levels=2 orbits=221 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=24 Dmodk=0 levels=2 orbits=289 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=25 Dmodk=1 levels=2 orbits=313 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=28 Dmodk=0 levels=2 orbits=393 collisions=0 classes: 1 2 4 7 time=5s
+SUMMARY q=15 k=4 D=29 Dmodk=1 levels=2 orbits=421 collisions=0 classes: 1 2 4 7 time=5s
+SUMMARY q=15 k=4 D=32 Dmodk=0 levels=2 orbits=513 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=33 Dmodk=1 levels=2 orbits=545 collisions=0 classes: 1 2 4 7 time=1s
+SUMMARY q=15 k=4 D=36 Dmodk=0 levels=2 orbits=649 collisions=0 classes: 1 2 4 7 time=2s
+SUMMARY q=15 k=4 D=37 Dmodk=1 levels=2 orbits=685 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=40 Dmodk=0 levels=2 orbits=801 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=41 Dmodk=1 levels=2 orbits=841 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=44 Dmodk=0 levels=2 orbits=969 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=45 Dmodk=1 levels=2 orbits=1013 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=48 Dmodk=0 levels=2 orbits=1153 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=49 Dmodk=1 levels=2 orbits=1201 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=52 Dmodk=0 levels=2 orbits=1353 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=53 Dmodk=1 levels=2 orbits=1405 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=56 Dmodk=0 levels=2 orbits=1569 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=57 Dmodk=1 levels=2 orbits=1625 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=60 Dmodk=0 levels=2 orbits=1801 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=61 Dmodk=1 levels=2 orbits=1861 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=64 Dmodk=0 levels=2 orbits=2049 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=65 Dmodk=1 levels=2 orbits=2113 collisions=0 classes: 1 2 4 7 time=2s
+SUMMARY q=15 k=4 D=68 Dmodk=0 levels=2 orbits=2313 collisions=0 classes: 1 2 4 7 time=3s
+SUMMARY q=15 k=4 D=69 Dmodk=1 levels=2 orbits=2381 collisions=0 classes: 1 2 4 7 time=1s
+SUMMARY q=15 k=4 D=72 Dmodk=0 levels=2 orbits=2593 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=73 Dmodk=1 levels=2 orbits=2665 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=76 Dmodk=0 levels=2 orbits=2889 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=77 Dmodk=1 levels=2 orbits=2965 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=80 Dmodk=0 levels=2 orbits=3201 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=81 Dmodk=1 levels=2 orbits=3281 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=84 Dmodk=0 levels=2 orbits=3529 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=85 Dmodk=1 levels=2 orbits=3613 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=88 Dmodk=0 levels=2 orbits=3873 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=89 Dmodk=1 levels=2 orbits=3961 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=92 Dmodk=0 levels=2 orbits=4233 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=93 Dmodk=1 levels=2 orbits=4325 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=96 Dmodk=0 levels=2 orbits=4609 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=97 Dmodk=1 levels=2 orbits=4705 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=100 Dmodk=0 levels=2 orbits=5001 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=101 Dmodk=1 levels=2 orbits=5101 collisions=0 classes: 1 2 4 7 time=1s
+SUMMARY q=15 k=4 D=104 Dmodk=0 levels=2 orbits=5409 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=105 Dmodk=1 levels=2 orbits=5513 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=108 Dmodk=0 levels=2 orbits=5833 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=109 Dmodk=1 levels=2 orbits=5941 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=112 Dmodk=0 levels=2 orbits=6273 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=113 Dmodk=1 levels=2 orbits=6385 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=116 Dmodk=0 levels=2 orbits=6729 collisions=0 classes: 1 2 4 7 time=1s
+SUMMARY q=15 k=4 D=117 Dmodk=1 levels=2 orbits=6845 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=120 Dmodk=0 levels=2 orbits=7201 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=121 Dmodk=1 levels=2 orbits=7321 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=124 Dmodk=0 levels=2 orbits=7689 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=125 Dmodk=1 levels=2 orbits=7813 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=128 Dmodk=0 levels=2 orbits=8193 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=129 Dmodk=1 levels=2 orbits=8321 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=132 Dmodk=0 levels=2 orbits=8713 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=133 Dmodk=1 levels=2 orbits=8845 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=136 Dmodk=0 levels=2 orbits=9249 collisions=0 classes: 1 2 4 7 time=1s
+SUMMARY q=15 k=4 D=137 Dmodk=1 levels=2 orbits=9385 collisions=0 classes: 1 2 4 7 time=2s
+SUMMARY q=15 k=4 D=140 Dmodk=0 levels=2 orbits=9801 collisions=0 classes: 1 2 4 7 time=3s
+SUMMARY q=15 k=4 D=141 Dmodk=1 levels=2 orbits=9941 collisions=0 classes: 1 2 4 7 time=1s
+SUMMARY q=15 k=4 D=144 Dmodk=0 levels=2 orbits=10369 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=145 Dmodk=1 levels=2 orbits=10513 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=148 Dmodk=0 levels=2 orbits=10953 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=149 Dmodk=1 levels=2 orbits=11101 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=152 Dmodk=0 levels=2 orbits=11553 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=153 Dmodk=1 levels=2 orbits=11705 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=156 Dmodk=0 levels=2 orbits=12169 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=157 Dmodk=1 levels=2 orbits=12325 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=160 Dmodk=0 levels=2 orbits=12801 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=161 Dmodk=1 levels=2 orbits=12961 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=164 Dmodk=0 levels=2 orbits=13449 collisions=0 classes: 1 2 4 7 time=1s
+SUMMARY q=15 k=4 D=165 Dmodk=1 levels=2 orbits=13613 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=168 Dmodk=0 levels=2 orbits=14113 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=169 Dmodk=1 levels=2 orbits=14281 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=172 Dmodk=0 levels=2 orbits=14793 collisions=0 classes: 1 2 4 7 time=1s
+SUMMARY q=15 k=4 D=173 Dmodk=1 levels=2 orbits=14965 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=176 Dmodk=0 levels=2 orbits=15489 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=177 Dmodk=1 levels=2 orbits=15665 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=180 Dmodk=0 levels=2 orbits=16201 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=181 Dmodk=1 levels=2 orbits=16381 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=184 Dmodk=0 levels=2 orbits=16929 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=185 Dmodk=1 levels=2 orbits=17113 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=188 Dmodk=0 levels=2 orbits=17673 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=189 Dmodk=1 levels=2 orbits=17861 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=192 Dmodk=0 levels=2 orbits=18433 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=193 Dmodk=1 levels=2 orbits=18625 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=196 Dmodk=0 levels=2 orbits=19209 collisions=0 classes: 1 2 4 7 time=0s
+SUMMARY q=15 k=4 D=197 Dmodk=1 levels=2 orbits=19405 collisions=0 classes: 1 2 4 7 time=2s
+SUMMARY q=15 k=4 D=200 Dmodk=0 levels=2 orbits=20001 collisions=0 classes: 1 2 4 7 time=2s
+SUMMARY q=15 k=4 D=201 Dmodk=1 levels=2 orbits=20201 collisions=0 classes: 1 2 4 7 time=1s
+SUMMARY q=16 k=4 D=4 Dmodk=0 levels=2 orbits=9 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=5 Dmodk=1 levels=2 orbits=13 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=8 Dmodk=0 levels=2 orbits=33 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=9 Dmodk=1 levels=2 orbits=41 collisions=0 classes: 1 3 5 7 time=1s
+SUMMARY q=16 k=4 D=12 Dmodk=0 levels=2 orbits=73 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=13 Dmodk=1 levels=2 orbits=85 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=16 Dmodk=0 levels=2 orbits=129 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=17 Dmodk=1 levels=2 orbits=145 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=20 Dmodk=0 levels=2 orbits=201 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=21 Dmodk=1 levels=2 orbits=221 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=24 Dmodk=0 levels=2 orbits=289 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=25 Dmodk=1 levels=2 orbits=313 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=28 Dmodk=0 levels=2 orbits=393 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=29 Dmodk=1 levels=2 orbits=421 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=32 Dmodk=0 levels=2 orbits=513 collisions=0 classes: 1 3 5 7 time=1s
+SUMMARY q=16 k=4 D=33 Dmodk=1 levels=2 orbits=545 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=36 Dmodk=0 levels=2 orbits=649 collisions=0 classes: 1 3 5 7 time=1s
+SUMMARY q=16 k=4 D=37 Dmodk=1 levels=2 orbits=685 collisions=0 classes: 1 3 5 7 time=1s
+SUMMARY q=16 k=4 D=40 Dmodk=0 levels=2 orbits=801 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=41 Dmodk=1 levels=2 orbits=841 collisions=0 classes: 1 3 5 7 time=1s
+SUMMARY q=16 k=4 D=44 Dmodk=0 levels=2 orbits=969 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=45 Dmodk=1 levels=2 orbits=1013 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=48 Dmodk=0 levels=2 orbits=1153 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=49 Dmodk=1 levels=2 orbits=1201 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=52 Dmodk=0 levels=2 orbits=1353 collisions=0 classes: 1 3 5 7 time=1s
+SUMMARY q=16 k=4 D=53 Dmodk=1 levels=2 orbits=1405 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=56 Dmodk=0 levels=2 orbits=1569 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=57 Dmodk=1 levels=2 orbits=1625 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=60 Dmodk=0 levels=2 orbits=1801 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=61 Dmodk=1 levels=2 orbits=1861 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=64 Dmodk=0 levels=2 orbits=2049 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=65 Dmodk=1 levels=2 orbits=2113 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=68 Dmodk=0 levels=2 orbits=2313 collisions=0 classes: 1 3 5 7 time=1s
+SUMMARY q=16 k=4 D=69 Dmodk=1 levels=2 orbits=2381 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=72 Dmodk=0 levels=2 orbits=2593 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=73 Dmodk=1 levels=2 orbits=2665 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=76 Dmodk=0 levels=2 orbits=2889 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=77 Dmodk=1 levels=2 orbits=2965 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=80 Dmodk=0 levels=2 orbits=3201 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=81 Dmodk=1 levels=2 orbits=3281 collisions=0 classes: 1 3 5 7 time=1s
+SUMMARY q=16 k=4 D=84 Dmodk=0 levels=2 orbits=3529 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=85 Dmodk=1 levels=2 orbits=3613 collisions=0 classes: 1 3 5 7 time=1s
+SUMMARY q=16 k=4 D=88 Dmodk=0 levels=2 orbits=3873 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=89 Dmodk=1 levels=2 orbits=3961 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=92 Dmodk=0 levels=2 orbits=4233 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=93 Dmodk=1 levels=2 orbits=4325 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=96 Dmodk=0 levels=2 orbits=4609 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=97 Dmodk=1 levels=2 orbits=4705 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=100 Dmodk=0 levels=2 orbits=5001 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=101 Dmodk=1 levels=2 orbits=5101 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=104 Dmodk=0 levels=2 orbits=5409 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=105 Dmodk=1 levels=2 orbits=5513 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=108 Dmodk=0 levels=2 orbits=5833 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=109 Dmodk=1 levels=2 orbits=5941 collisions=0 classes: 1 3 5 7 time=1s
+SUMMARY q=16 k=4 D=112 Dmodk=0 levels=2 orbits=6273 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=113 Dmodk=1 levels=2 orbits=6385 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=116 Dmodk=0 levels=2 orbits=6729 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=117 Dmodk=1 levels=2 orbits=6845 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=120 Dmodk=0 levels=2 orbits=7201 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=121 Dmodk=1 levels=2 orbits=7321 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=124 Dmodk=0 levels=2 orbits=7689 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=125 Dmodk=1 levels=2 orbits=7813 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=128 Dmodk=0 levels=2 orbits=8193 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=129 Dmodk=1 levels=2 orbits=8321 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=132 Dmodk=0 levels=2 orbits=8713 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=133 Dmodk=1 levels=2 orbits=8845 collisions=0 classes: 1 3 5 7 time=1s
+SUMMARY q=16 k=4 D=136 Dmodk=0 levels=2 orbits=9249 collisions=0 classes: 1 3 5 7 time=1s
+SUMMARY q=16 k=4 D=137 Dmodk=1 levels=2 orbits=9385 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=140 Dmodk=0 levels=2 orbits=9801 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=141 Dmodk=1 levels=2 orbits=9941 collisions=0 classes: 1 3 5 7 time=1s
+SUMMARY q=16 k=4 D=144 Dmodk=0 levels=2 orbits=10369 collisions=0 classes: 1 3 5 7 time=3s
+SUMMARY q=16 k=4 D=145 Dmodk=1 levels=2 orbits=10513 collisions=0 classes: 1 3 5 7 time=1s
+SUMMARY q=16 k=4 D=148 Dmodk=0 levels=2 orbits=10953 collisions=0 classes: 1 3 5 7 time=1s
+SUMMARY q=16 k=4 D=149 Dmodk=1 levels=2 orbits=11101 collisions=0 classes: 1 3 5 7 time=3s
+SUMMARY q=16 k=4 D=152 Dmodk=0 levels=2 orbits=11553 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=153 Dmodk=1 levels=2 orbits=11705 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=156 Dmodk=0 levels=2 orbits=12169 collisions=0 classes: 1 3 5 7 time=1s
+SUMMARY q=16 k=4 D=157 Dmodk=1 levels=2 orbits=12325 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=160 Dmodk=0 levels=2 orbits=12801 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=161 Dmodk=1 levels=2 orbits=12961 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=164 Dmodk=0 levels=2 orbits=13449 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=165 Dmodk=1 levels=2 orbits=13613 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=168 Dmodk=0 levels=2 orbits=14113 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=169 Dmodk=1 levels=2 orbits=14281 collisions=0 classes: 1 3 5 7 time=1s
+SUMMARY q=16 k=4 D=172 Dmodk=0 levels=2 orbits=14793 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=173 Dmodk=1 levels=2 orbits=14965 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=176 Dmodk=0 levels=2 orbits=15489 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=177 Dmodk=1 levels=2 orbits=15665 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=180 Dmodk=0 levels=2 orbits=16201 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=181 Dmodk=1 levels=2 orbits=16381 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=184 Dmodk=0 levels=2 orbits=16929 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=185 Dmodk=1 levels=2 orbits=17113 collisions=0 classes: 1 3 5 7 time=1s
+SUMMARY q=16 k=4 D=188 Dmodk=0 levels=2 orbits=17673 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=189 Dmodk=1 levels=2 orbits=17861 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=192 Dmodk=0 levels=2 orbits=18433 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=193 Dmodk=1 levels=2 orbits=18625 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=196 Dmodk=0 levels=2 orbits=19209 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=197 Dmodk=1 levels=2 orbits=19405 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=200 Dmodk=0 levels=2 orbits=20001 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=16 k=4 D=201 Dmodk=1 levels=2 orbits=20201 collisions=0 classes: 1 3 5 7 time=0s
+SUMMARY q=20 k=4 D=4 Dmodk=0 levels=3 orbits=9 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=5 Dmodk=1 levels=3 orbits=13 collisions=0 classes: 1 3 7 9 time=1s
+SUMMARY q=20 k=4 D=8 Dmodk=0 levels=3 orbits=33 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=9 Dmodk=1 levels=3 orbits=41 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=12 Dmodk=0 levels=3 orbits=73 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=13 Dmodk=1 levels=3 orbits=85 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=16 Dmodk=0 levels=3 orbits=129 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=17 Dmodk=1 levels=3 orbits=145 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=20 Dmodk=0 levels=3 orbits=201 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=21 Dmodk=1 levels=3 orbits=221 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=24 Dmodk=0 levels=3 orbits=289 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=25 Dmodk=1 levels=3 orbits=313 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=28 Dmodk=0 levels=3 orbits=393 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=29 Dmodk=1 levels=3 orbits=421 collisions=0 classes: 1 3 7 9 time=1s
+SUMMARY q=20 k=4 D=32 Dmodk=0 levels=3 orbits=513 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=33 Dmodk=1 levels=3 orbits=545 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=36 Dmodk=0 levels=3 orbits=649 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=37 Dmodk=1 levels=3 orbits=685 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=40 Dmodk=0 levels=3 orbits=801 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=41 Dmodk=1 levels=3 orbits=841 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=44 Dmodk=0 levels=3 orbits=969 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=45 Dmodk=1 levels=3 orbits=1013 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=48 Dmodk=0 levels=3 orbits=1153 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=49 Dmodk=1 levels=3 orbits=1201 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=52 Dmodk=0 levels=3 orbits=1353 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=53 Dmodk=1 levels=3 orbits=1405 collisions=0 classes: 1 3 7 9 time=1s
+SUMMARY q=20 k=4 D=56 Dmodk=0 levels=3 orbits=1569 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=57 Dmodk=1 levels=3 orbits=1625 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=60 Dmodk=0 levels=3 orbits=1801 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=61 Dmodk=1 levels=3 orbits=1861 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=64 Dmodk=0 levels=3 orbits=2049 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=65 Dmodk=1 levels=3 orbits=2113 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=68 Dmodk=0 levels=3 orbits=2313 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=69 Dmodk=1 levels=3 orbits=2381 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=72 Dmodk=0 levels=3 orbits=2593 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=73 Dmodk=1 levels=3 orbits=2665 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=76 Dmodk=0 levels=3 orbits=2889 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=77 Dmodk=1 levels=3 orbits=2965 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=80 Dmodk=0 levels=3 orbits=3201 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=81 Dmodk=1 levels=3 orbits=3281 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=84 Dmodk=0 levels=3 orbits=3529 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=85 Dmodk=1 levels=3 orbits=3613 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=88 Dmodk=0 levels=3 orbits=3873 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=89 Dmodk=1 levels=3 orbits=3961 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=92 Dmodk=0 levels=3 orbits=4233 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=93 Dmodk=1 levels=3 orbits=4325 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=96 Dmodk=0 levels=3 orbits=4609 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=97 Dmodk=1 levels=3 orbits=4705 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=100 Dmodk=0 levels=3 orbits=5001 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=101 Dmodk=1 levels=3 orbits=5101 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=104 Dmodk=0 levels=3 orbits=5409 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=105 Dmodk=1 levels=3 orbits=5513 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=108 Dmodk=0 levels=3 orbits=5833 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=109 Dmodk=1 levels=3 orbits=5941 collisions=0 classes: 1 3 7 9 time=1s
+SUMMARY q=20 k=4 D=112 Dmodk=0 levels=3 orbits=6273 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=113 Dmodk=1 levels=3 orbits=6385 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=116 Dmodk=0 levels=3 orbits=6729 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=117 Dmodk=1 levels=3 orbits=6845 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=120 Dmodk=0 levels=3 orbits=7201 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=121 Dmodk=1 levels=3 orbits=7321 collisions=0 classes: 1 3 7 9 time=1s
+SUMMARY q=20 k=4 D=124 Dmodk=0 levels=3 orbits=7689 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=125 Dmodk=1 levels=3 orbits=7813 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=128 Dmodk=0 levels=3 orbits=8193 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=129 Dmodk=1 levels=3 orbits=8321 collisions=0 classes: 1 3 7 9 time=1s
+SUMMARY q=20 k=4 D=132 Dmodk=0 levels=3 orbits=8713 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=133 Dmodk=1 levels=3 orbits=8845 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=136 Dmodk=0 levels=3 orbits=9249 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=137 Dmodk=1 levels=3 orbits=9385 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=140 Dmodk=0 levels=3 orbits=9801 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=141 Dmodk=1 levels=3 orbits=9941 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=144 Dmodk=0 levels=3 orbits=10369 collisions=0 classes: 1 3 7 9 time=1s
+SUMMARY q=20 k=4 D=145 Dmodk=1 levels=3 orbits=10513 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=148 Dmodk=0 levels=3 orbits=10953 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=149 Dmodk=1 levels=3 orbits=11101 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=152 Dmodk=0 levels=3 orbits=11553 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=153 Dmodk=1 levels=3 orbits=11705 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=156 Dmodk=0 levels=3 orbits=12169 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=157 Dmodk=1 levels=3 orbits=12325 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=160 Dmodk=0 levels=3 orbits=12801 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=161 Dmodk=1 levels=3 orbits=12961 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=164 Dmodk=0 levels=3 orbits=13449 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=165 Dmodk=1 levels=3 orbits=13613 collisions=0 classes: 1 3 7 9 time=1s
+SUMMARY q=20 k=4 D=168 Dmodk=0 levels=3 orbits=14113 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=169 Dmodk=1 levels=3 orbits=14281 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=172 Dmodk=0 levels=3 orbits=14793 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=173 Dmodk=1 levels=3 orbits=14965 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=176 Dmodk=0 levels=3 orbits=15489 collisions=0 classes: 1 3 7 9 time=1s
+SUMMARY q=20 k=4 D=177 Dmodk=1 levels=3 orbits=15665 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=180 Dmodk=0 levels=3 orbits=16201 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=181 Dmodk=1 levels=3 orbits=16381 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=184 Dmodk=0 levels=3 orbits=16929 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=185 Dmodk=1 levels=3 orbits=17113 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=188 Dmodk=0 levels=3 orbits=17673 collisions=0 classes: 1 3 7 9 time=1s
+SUMMARY q=20 k=4 D=189 Dmodk=1 levels=3 orbits=17861 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=192 Dmodk=0 levels=3 orbits=18433 collisions=0 classes: 1 3 7 9 time=1s
+SUMMARY q=20 k=4 D=193 Dmodk=1 levels=3 orbits=18625 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=196 Dmodk=0 levels=3 orbits=19209 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=197 Dmodk=1 levels=3 orbits=19405 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=200 Dmodk=0 levels=3 orbits=20001 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=20 k=4 D=201 Dmodk=1 levels=3 orbits=20201 collisions=0 classes: 1 3 7 9 time=0s
+SUMMARY q=21 k=6 D=6 Dmodk=0 levels=2 orbits=79 collisions=0 classes: 1 2 4 5 8 10 time=0s
+SUMMARY q=21 k=6 D=7 Dmodk=1 levels=2 orbits=131 collisions=0 classes: 1 2 4 5 8 10 time=0s
+SUMMARY q=21 k=6 D=12 Dmodk=0 levels=2 orbits=958 collisions=0 classes: 1 2 4 5 8 10 time=0s
+SUMMARY q=21 k=6 D=13 Dmodk=1 levels=2 orbits=1296 collisions=0 classes: 1 2 4 5 8 10 time=0s
+SUMMARY q=21 k=6 D=18 Dmodk=0 levels=2 orbits=4582 collisions=0 classes: 1 2 4 5 8 10 time=0s
+SUMMARY q=21 k=6 D=19 Dmodk=1 levels=2 orbits=5656 collisions=0 classes: 1 2 4 5 8 10 time=1s
+SUMMARY q=21 k=6 D=24 Dmodk=0 levels=2 orbits=14191 collisions=0 classes: 1 2 4 5 8 10 time=0s
+SUMMARY q=21 k=6 D=25 Dmodk=1 levels=2 orbits=16667 collisions=0 classes: 1 2 4 5 8 10 time=0s
+SUMMARY q=21 k=6 D=30 Dmodk=0 levels=2 orbits=34321 collisions=0 classes: 1 2 4 5 8 10 time=0s
+SUMMARY q=21 k=6 D=31 Dmodk=1 levels=2 orbits=39081 collisions=0 classes: 1 2 4 5 8 10 time=0s
+SUMMARY q=21 k=6 D=36 Dmodk=0 levels=2 orbits=70804 collisions=0 classes: 1 2 4 5 8 10 time=0s
+SUMMARY q=21 k=6 D=37 Dmodk=1 levels=2 orbits=78946 collisions=0 classes: 1 2 4 5 8 10 time=0s
+SUMMARY q=21 k=6 D=42 Dmodk=0 levels=2 orbits=130768 collisions=0 classes: 1 2 4 5 8 10 time=1s
+SUMMARY q=21 k=6 D=43 Dmodk=1 levels=2 orbits=143606 collisions=0 classes: 1 2 4 5 8 10 time=4s
+SUMMARY q=21 k=6 D=48 Dmodk=0 levels=2 orbits=222637 collisions=0 classes: 1 2 4 5 8 10 time=1s
+SUMMARY q=21 k=6 D=49 Dmodk=1 levels=2 orbits=241701 collisions=0 classes: 1 2 4 5 8 10 time=1s
+SUMMARY q=21 k=6 D=54 Dmodk=0 levels=2 orbits=356131 collisions=0 classes: 1 2 4 5 8 10 time=6s
+SUMMARY q=21 k=6 D=55 Dmodk=1 levels=2 orbits=383167 collisions=0 classes: 1 2 4 5 8 10 time=4s
+SUMMARY q=21 k=6 D=60 Dmodk=0 levels=2 orbits=542266 collisions=0 classes: 1 2 4 5 8 10 time=3s
+SUMMARY q=21 k=6 D=61 Dmodk=1 levels=2 orbits=579236 collisions=0 classes: 1 2 4 5 8 10 time=6s
+SUMMARY q=21 k=6 D=66 Dmodk=0 levels=2 orbits=793354 collisions=0 classes: 1 2 4 5 8 10 time=4s
+SUMMARY q=21 k=6 D=67 Dmodk=1 levels=2 orbits=842436 collisions=0 classes: 1 2 4 5 8 10 time=2s
+SUMMARY q=21 k=6 D=72 Dmodk=0 levels=2 orbits=1123003 collisions=0 classes: 1 2 4 5 8 10 time=3s
+SUMMARY q=21 k=6 D=73 Dmodk=1 levels=2 orbits=1186591 collisions=0 classes: 1 2 4 5 8 10 time=4s
+SUMMARY q=22 k=5 D=5 Dmodk=0 levels=2 orbits=25 collisions=0 classes: 1 3 5 7 9 time=1s
+SUMMARY q=22 k=5 D=6 Dmodk=1 levels=2 orbits=41 collisions=0 classes: 1 3 5 7 9 time=0s
+SUMMARY q=22 k=5 D=10 Dmodk=0 levels=2 orbits=175 collisions=0 classes: 1 3 5 7 9 time=0s
+SUMMARY q=22 k=5 D=11 Dmodk=1 levels=2 orbits=231 collisions=0 classes: 1 3 5 7 9 time=0s
+SUMMARY q=22 k=5 D=15 Dmodk=0 levels=2 orbits=575 collisions=0 classes: 1 3 5 7 9 time=1s
+SUMMARY q=22 k=5 D=16 Dmodk=1 levels=2 orbits=696 collisions=0 classes: 1 3 5 7 9 time=0s
+SUMMARY q=22 k=5 D=20 Dmodk=0 levels=2 orbits=1350 collisions=0 classes: 1 3 5 7 9 time=0s
+SUMMARY q=22 k=5 D=21 Dmodk=1 levels=2 orbits=1561 collisions=0 classes: 1 3 5 7 9 time=0s
+SUMMARY q=22 k=5 D=25 Dmodk=0 levels=2 orbits=2625 collisions=0 classes: 1 3 5 7 9 time=0s
+SUMMARY q=22 k=5 D=26 Dmodk=1 levels=2 orbits=2951 collisions=0 classes: 1 3 5 7 9 time=0s
+SUMMARY q=22 k=5 D=30 Dmodk=0 levels=2 orbits=4525 collisions=0 classes: 1 3 5 7 9 time=0s
+SUMMARY q=22 k=5 D=31 Dmodk=1 levels=2 orbits=4991 collisions=0 classes: 1 3 5 7 9 time=0s
+SUMMARY q=22 k=5 D=35 Dmodk=0 levels=2 orbits=7175 collisions=0 classes: 1 3 5 7 9 time=0s
+SUMMARY q=22 k=5 D=36 Dmodk=1 levels=2 orbits=7806 collisions=0 classes: 1 3 5 7 9 time=0s
+SUMMARY q=22 k=5 D=40 Dmodk=0 levels=2 orbits=10700 collisions=0 classes: 1 3 5 7 9 time=0s
+SUMMARY q=22 k=5 D=41 Dmodk=1 levels=2 orbits=11521 collisions=0 classes: 1 3 5 7 9 time=0s
+SUMMARY q=22 k=5 D=45 Dmodk=0 levels=2 orbits=15225 collisions=0 classes: 1 3 5 7 9 time=0s
+SUMMARY q=22 k=5 D=46 Dmodk=1 levels=2 orbits=16261 collisions=0 classes: 1 3 5 7 9 time=1s
+SUMMARY q=22 k=5 D=50 Dmodk=0 levels=2 orbits=20875 collisions=0 classes: 1 3 5 7 9 time=0s
+SUMMARY q=22 k=5 D=51 Dmodk=1 levels=2 orbits=22151 collisions=0 classes: 1 3 5 7 9 time=0s
+SUMMARY q=22 k=5 D=55 Dmodk=0 levels=2 orbits=27775 collisions=0 classes: 1 3 5 7 9 time=0s
+SUMMARY q=22 k=5 D=56 Dmodk=1 levels=2 orbits=29316 collisions=0 classes: 1 3 5 7 9 time=0s
+SUMMARY q=22 k=5 D=60 Dmodk=0 levels=2 orbits=36050 collisions=0 classes: 1 3 5 7 9 time=1s
+SUMMARY q=22 k=5 D=61 Dmodk=1 levels=2 orbits=37881 collisions=0 classes: 1 3 5 7 9 time=0s
+SUMMARY q=22 k=5 D=65 Dmodk=0 levels=2 orbits=45825 collisions=0 classes: 1 3 5 7 9 time=0s
+SUMMARY q=22 k=5 D=66 Dmodk=1 levels=2 orbits=47971 collisions=0 classes: 1 3 5 7 9 time=0s
+SUMMARY q=22 k=5 D=70 Dmodk=0 levels=2 orbits=57225 collisions=0 classes: 1 3 5 7 9 time=0s
+SUMMARY q=22 k=5 D=71 Dmodk=1 levels=2 orbits=59711 collisions=0 classes: 1 3 5 7 9 time=0s
+SUMMARY q=22 k=5 D=75 Dmodk=0 levels=2 orbits=70375 collisions=0 classes: 1 3 5 7 9 time=1s
+SUMMARY q=22 k=5 D=76 Dmodk=1 levels=2 orbits=73226 collisions=0 classes: 1 3 5 7 9 time=0s
+SUMMARY q=22 k=5 D=80 Dmodk=0 levels=2 orbits=85400 collisions=0 classes: 1 3 5 7 9 time=0s
+SUMMARY q=22 k=5 D=81 Dmodk=1 levels=2 orbits=88641 collisions=0 classes: 1 3 5 7 9 time=1s
+SUMMARY q=22 k=5 D=85 Dmodk=0 levels=2 orbits=102425 collisions=0 classes: 1 3 5 7 9 time=0s
+SUMMARY q=22 k=5 D=86 Dmodk=1 levels=2 orbits=106081 collisions=0 classes: 1 3 5 7 9 time=0s
+SUMMARY q=22 k=5 D=90 Dmodk=0 levels=2 orbits=121575 collisions=0 classes: 1 3 5 7 9 time=0s
+SUMMARY q=22 k=5 D=91 Dmodk=1 levels=2 orbits=125671 collisions=0 classes: 1 3 5 7 9 time=1s
+SUMMARY q=22 k=5 D=95 Dmodk=0 levels=2 orbits=142975 collisions=0 classes: 1 3 5 7 9 time=0s
+SUMMARY q=22 k=5 D=96 Dmodk=1 levels=2 orbits=147536 collisions=0 classes: 1 3 5 7 9 time=1s
+SUMMARY q=22 k=5 D=100 Dmodk=0 levels=2 orbits=166750 collisions=0 classes: 1 3 5 7 9 time=0s
+SUMMARY q=22 k=5 D=101 Dmodk=1 levels=2 orbits=171801 collisions=0 classes: 1 3 5 7 9 time=1s
+SUMMARY q=22 k=5 D=105 Dmodk=0 levels=2 orbits=193025 collisions=0 classes: 1 3 5 7 9 time=1s
+SUMMARY q=22 k=5 D=106 Dmodk=1 levels=2 orbits=198591 collisions=0 classes: 1 3 5 7 9 time=1s
+SUMMARY q=22 k=5 D=110 Dmodk=0 levels=2 orbits=221925 collisions=0 classes: 1 3 5 7 9 time=0s
+SUMMARY q=22 k=5 D=111 Dmodk=1 levels=2 orbits=228031 collisions=0 classes: 1 3 5 7 9 time=1s
+SUMMARY q=22 k=5 D=115 Dmodk=0 levels=2 orbits=253575 collisions=0 classes: 1 3 5 7 9 time=1s
+SUMMARY q=22 k=5 D=116 Dmodk=1 levels=2 orbits=260246 collisions=0 classes: 1 3 5 7 9 time=1s
+SUMMARY q=22 k=5 D=120 Dmodk=0 levels=2 orbits=288100 collisions=0 classes: 1 3 5 7 9 time=1s
+SUMMARY q=22 k=5 D=121 Dmodk=1 levels=2 orbits=295361 collisions=0 classes: 1 3 5 7 9 time=1s
+SUMMARY q=22 k=5 D=125 Dmodk=0 levels=2 orbits=325625 collisions=0 classes: 1 3 5 7 9 time=2s
+SUMMARY q=22 k=5 D=126 Dmodk=1 levels=2 orbits=333501 collisions=0 classes: 1 3 5 7 9 time=2s
+SUMMARY q=22 k=5 D=130 Dmodk=0 levels=2 orbits=366275 collisions=0 classes: 1 3 5 7 9 time=2s
+SUMMARY q=22 k=5 D=131 Dmodk=1 levels=2 orbits=374791 collisions=0 classes: 1 3 5 7 9 time=1s
+SUMMARY q=22 k=5 D=135 Dmodk=0 levels=2 orbits=410175 collisions=0 classes: 1 3 5 7 9 time=2s
+SUMMARY q=22 k=5 D=136 Dmodk=1 levels=2 orbits=419356 collisions=0 classes: 1 3 5 7 9 time=1s
+SUMMARY q=22 k=5 D=140 Dmodk=0 levels=2 orbits=457450 collisions=0 classes: 1 3 5 7 9 time=1s
+SUMMARY q=22 k=5 D=141 Dmodk=1 levels=2 orbits=467321 collisions=0 classes: 1 3 5 7 9 time=3s
+SUMMARY q=22 k=5 D=145 Dmodk=0 levels=2 orbits=508225 collisions=0 classes: 1 3 5 7 9 time=3s
+SUMMARY q=22 k=5 D=146 Dmodk=1 levels=2 orbits=518811 collisions=0 classes: 1 3 5 7 9 time=2s
+SUMMARY q=24 k=4 D=4 Dmodk=0 levels=3 orbits=10 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=5 Dmodk=1 levels=3 orbits=13 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=8 Dmodk=0 levels=3 orbits=34 collisions=0 classes: 1 5 7 11 time=1s
+SUMMARY q=24 k=4 D=9 Dmodk=1 levels=3 orbits=41 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=12 Dmodk=0 levels=3 orbits=74 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=13 Dmodk=1 levels=3 orbits=85 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=16 Dmodk=0 levels=3 orbits=130 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=17 Dmodk=1 levels=3 orbits=145 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=20 Dmodk=0 levels=3 orbits=202 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=21 Dmodk=1 levels=3 orbits=221 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=24 Dmodk=0 levels=3 orbits=290 collisions=0 classes: 1 5 7 11 time=1s
+SUMMARY q=24 k=4 D=25 Dmodk=1 levels=3 orbits=313 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=28 Dmodk=0 levels=3 orbits=394 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=29 Dmodk=1 levels=3 orbits=421 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=32 Dmodk=0 levels=3 orbits=514 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=33 Dmodk=1 levels=3 orbits=545 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=36 Dmodk=0 levels=3 orbits=650 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=37 Dmodk=1 levels=3 orbits=685 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=40 Dmodk=0 levels=3 orbits=802 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=41 Dmodk=1 levels=3 orbits=841 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=44 Dmodk=0 levels=3 orbits=970 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=45 Dmodk=1 levels=3 orbits=1013 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=48 Dmodk=0 levels=3 orbits=1154 collisions=0 classes: 1 5 7 11 time=1s
+SUMMARY q=24 k=4 D=49 Dmodk=1 levels=3 orbits=1201 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=52 Dmodk=0 levels=3 orbits=1354 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=53 Dmodk=1 levels=3 orbits=1405 collisions=0 classes: 1 5 7 11 time=1s
+SUMMARY q=24 k=4 D=56 Dmodk=0 levels=3 orbits=1570 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=57 Dmodk=1 levels=3 orbits=1625 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=60 Dmodk=0 levels=3 orbits=1802 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=61 Dmodk=1 levels=3 orbits=1861 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=64 Dmodk=0 levels=3 orbits=2050 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=65 Dmodk=1 levels=3 orbits=2113 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=68 Dmodk=0 levels=3 orbits=2314 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=69 Dmodk=1 levels=3 orbits=2381 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=72 Dmodk=0 levels=3 orbits=2594 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=73 Dmodk=1 levels=3 orbits=2665 collisions=0 classes: 1 5 7 11 time=1s
+SUMMARY q=24 k=4 D=76 Dmodk=0 levels=3 orbits=2890 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=77 Dmodk=1 levels=3 orbits=2965 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=80 Dmodk=0 levels=3 orbits=3202 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=81 Dmodk=1 levels=3 orbits=3281 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=84 Dmodk=0 levels=3 orbits=3530 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=85 Dmodk=1 levels=3 orbits=3613 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=88 Dmodk=0 levels=3 orbits=3874 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=89 Dmodk=1 levels=3 orbits=3961 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=92 Dmodk=0 levels=3 orbits=4234 collisions=0 classes: 1 5 7 11 time=1s
+SUMMARY q=24 k=4 D=93 Dmodk=1 levels=3 orbits=4325 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=96 Dmodk=0 levels=3 orbits=4610 collisions=0 classes: 1 5 7 11 time=1s
+SUMMARY q=24 k=4 D=97 Dmodk=1 levels=3 orbits=4705 collisions=0 classes: 1 5 7 11 time=1s
+SUMMARY q=24 k=4 D=100 Dmodk=0 levels=3 orbits=5002 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=101 Dmodk=1 levels=3 orbits=5101 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=104 Dmodk=0 levels=3 orbits=5410 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=105 Dmodk=1 levels=3 orbits=5513 collisions=0 classes: 1 5 7 11 time=1s
+SUMMARY q=24 k=4 D=108 Dmodk=0 levels=3 orbits=5834 collisions=0 classes: 1 5 7 11 time=4s
+SUMMARY q=24 k=4 D=109 Dmodk=1 levels=3 orbits=5941 collisions=0 classes: 1 5 7 11 time=5s
+SUMMARY q=24 k=4 D=112 Dmodk=0 levels=3 orbits=6274 collisions=0 classes: 1 5 7 11 time=3s
+SUMMARY q=24 k=4 D=113 Dmodk=1 levels=3 orbits=6385 collisions=0 classes: 1 5 7 11 time=4s
+SUMMARY q=24 k=4 D=116 Dmodk=0 levels=3 orbits=6730 collisions=0 classes: 1 5 7 11 time=2s
+SUMMARY q=24 k=4 D=117 Dmodk=1 levels=3 orbits=6845 collisions=0 classes: 1 5 7 11 time=2s
+SUMMARY q=24 k=4 D=120 Dmodk=0 levels=3 orbits=7202 collisions=0 classes: 1 5 7 11 time=3s
+SUMMARY q=24 k=4 D=121 Dmodk=1 levels=3 orbits=7321 collisions=0 classes: 1 5 7 11 time=4s
+SUMMARY q=24 k=4 D=124 Dmodk=0 levels=3 orbits=7690 collisions=0 classes: 1 5 7 11 time=2s
+SUMMARY q=24 k=4 D=125 Dmodk=1 levels=3 orbits=7813 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=128 Dmodk=0 levels=3 orbits=8194 collisions=0 classes: 1 5 7 11 time=1s
+SUMMARY q=24 k=4 D=129 Dmodk=1 levels=3 orbits=8321 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=132 Dmodk=0 levels=3 orbits=8714 collisions=0 classes: 1 5 7 11 time=2s
+SUMMARY q=24 k=4 D=133 Dmodk=1 levels=3 orbits=8845 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=136 Dmodk=0 levels=3 orbits=9250 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=137 Dmodk=1 levels=3 orbits=9385 collisions=0 classes: 1 5 7 11 time=1s
+SUMMARY q=24 k=4 D=140 Dmodk=0 levels=3 orbits=9802 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=141 Dmodk=1 levels=3 orbits=9941 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=144 Dmodk=0 levels=3 orbits=10370 collisions=0 classes: 1 5 7 11 time=1s
+SUMMARY q=24 k=4 D=145 Dmodk=1 levels=3 orbits=10513 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=148 Dmodk=0 levels=3 orbits=10954 collisions=0 classes: 1 5 7 11 time=1s
+SUMMARY q=24 k=4 D=149 Dmodk=1 levels=3 orbits=11101 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=152 Dmodk=0 levels=3 orbits=11554 collisions=0 classes: 1 5 7 11 time=2s
+SUMMARY q=24 k=4 D=153 Dmodk=1 levels=3 orbits=11705 collisions=0 classes: 1 5 7 11 time=1s
+SUMMARY q=24 k=4 D=156 Dmodk=0 levels=3 orbits=12170 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=157 Dmodk=1 levels=3 orbits=12325 collisions=0 classes: 1 5 7 11 time=1s
+SUMMARY q=24 k=4 D=160 Dmodk=0 levels=3 orbits=12802 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=161 Dmodk=1 levels=3 orbits=12961 collisions=0 classes: 1 5 7 11 time=2s
+SUMMARY q=24 k=4 D=164 Dmodk=0 levels=3 orbits=13450 collisions=0 classes: 1 5 7 11 time=1s
+SUMMARY q=24 k=4 D=165 Dmodk=1 levels=3 orbits=13613 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=168 Dmodk=0 levels=3 orbits=14114 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=169 Dmodk=1 levels=3 orbits=14281 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=172 Dmodk=0 levels=3 orbits=14794 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=173 Dmodk=1 levels=3 orbits=14965 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=176 Dmodk=0 levels=3 orbits=15490 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=177 Dmodk=1 levels=3 orbits=15665 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=180 Dmodk=0 levels=3 orbits=16202 collisions=0 classes: 1 5 7 11 time=3s
+SUMMARY q=24 k=4 D=181 Dmodk=1 levels=3 orbits=16381 collisions=0 classes: 1 5 7 11 time=1s
+SUMMARY q=24 k=4 D=184 Dmodk=0 levels=3 orbits=16930 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=185 Dmodk=1 levels=3 orbits=17113 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=188 Dmodk=0 levels=3 orbits=17674 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=189 Dmodk=1 levels=3 orbits=17861 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=192 Dmodk=0 levels=3 orbits=18434 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=193 Dmodk=1 levels=3 orbits=18625 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=196 Dmodk=0 levels=3 orbits=19210 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=197 Dmodk=1 levels=3 orbits=19405 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=200 Dmodk=0 levels=3 orbits=20002 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=24 k=4 D=201 Dmodk=1 levels=3 orbits=20201 collisions=0 classes: 1 5 7 11 time=0s
+SUMMARY q=26 k=6 D=6 Dmodk=0 levels=2 orbits=79 collisions=0 classes: 1 3 5 7 9 11 time=0s
+SUMMARY q=26 k=6 D=7 Dmodk=1 levels=2 orbits=131 collisions=0 classes: 1 3 5 7 9 11 time=0s
+SUMMARY q=26 k=6 D=12 Dmodk=0 levels=2 orbits=958 collisions=0 classes: 1 3 5 7 9 11 time=0s
+SUMMARY q=26 k=6 D=13 Dmodk=1 levels=2 orbits=1296 collisions=0 classes: 1 3 5 7 9 11 time=0s
+SUMMARY q=26 k=6 D=18 Dmodk=0 levels=2 orbits=4582 collisions=0 classes: 1 3 5 7 9 11 time=0s
+SUMMARY q=26 k=6 D=19 Dmodk=1 levels=2 orbits=5656 collisions=0 classes: 1 3 5 7 9 11 time=1s
+SUMMARY q=26 k=6 D=24 Dmodk=0 levels=2 orbits=14191 collisions=0 classes: 1 3 5 7 9 11 time=0s
+SUMMARY q=26 k=6 D=25 Dmodk=1 levels=2 orbits=16667 collisions=0 classes: 1 3 5 7 9 11 time=0s
+SUMMARY q=26 k=6 D=30 Dmodk=0 levels=2 orbits=34321 collisions=0 classes: 1 3 5 7 9 11 time=0s
+SUMMARY q=26 k=6 D=31 Dmodk=1 levels=2 orbits=39081 collisions=0 classes: 1 3 5 7 9 11 time=0s
+SUMMARY q=26 k=6 D=36 Dmodk=0 levels=2 orbits=70804 collisions=0 classes: 1 3 5 7 9 11 time=0s
+SUMMARY q=26 k=6 D=37 Dmodk=1 levels=2 orbits=78946 collisions=0 classes: 1 3 5 7 9 11 time=0s
+SUMMARY q=26 k=6 D=42 Dmodk=0 levels=2 orbits=130768 collisions=0 classes: 1 3 5 7 9 11 time=0s
+SUMMARY q=26 k=6 D=43 Dmodk=1 levels=2 orbits=143606 collisions=0 classes: 1 3 5 7 9 11 time=0s
+SUMMARY q=26 k=6 D=48 Dmodk=0 levels=2 orbits=222637 collisions=0 classes: 1 3 5 7 9 11 time=1s
+SUMMARY q=26 k=6 D=49 Dmodk=1 levels=2 orbits=241701 collisions=0 classes: 1 3 5 7 9 11 time=1s
+SUMMARY q=26 k=6 D=54 Dmodk=0 levels=2 orbits=356131 collisions=0 classes: 1 3 5 7 9 11 time=2s
+SUMMARY q=26 k=6 D=55 Dmodk=1 levels=2 orbits=383167 collisions=0 classes: 1 3 5 7 9 11 time=2s
+SUMMARY q=26 k=6 D=60 Dmodk=0 levels=2 orbits=542266 collisions=0 classes: 1 3 5 7 9 11 time=6s
+SUMMARY q=26 k=6 D=61 Dmodk=1 levels=2 orbits=579236 collisions=0 classes: 1 3 5 7 9 11 time=7s
+SUMMARY q=26 k=6 D=66 Dmodk=0 levels=2 orbits=793354 collisions=0 classes: 1 3 5 7 9 11 time=5s
+SUMMARY q=26 k=6 D=67 Dmodk=1 levels=2 orbits=842436 collisions=0 classes: 1 3 5 7 9 11 time=4s
+SUMMARY q=26 k=6 D=72 Dmodk=0 levels=2 orbits=1123003 collisions=0 classes: 1 3 5 7 9 11 time=6s
+SUMMARY q=26 k=6 D=73 Dmodk=1 levels=2 orbits=1186591 collisions=0 classes: 1 3 5 7 9 11 time=6s
+SUMMARY q=27 k=9 D=9 Dmodk=0 levels=2 orbits=2703 collisions=6 classes: 1 2 4 5 7 8 10 11 13 time=0s
+SUMMARY q=27 k=9 D=10 Dmodk=1 levels=2 orbits=4861 collisions=0 classes: 1 2 4 5 7 8 10 11 13 time=0s
+SUMMARY q=27 k=9 D=18 Dmodk=0 levels=2 orbits=170889 collisions=0 classes: 1 2 4 5 7 8 10 11 13 time=3s
+SUMMARY q=27 k=9 D=19 Dmodk=1 levels=2 orbits=241813 collisions=0 classes: 1 2 4 5 7 8 10 11 13 time=2s
+SUMMARY q=27 k=9 D=27 Dmodk=0 levels=2 orbits=2441511 collisions=0 classes: 1 2 4 5 7 8 10 11 13 time=12s
+SUMMARY q=27 k=9 D=28 Dmodk=1 levels=2 orbits=3115585 collisions=0 classes: 1 2 4 5 7 8 10 11 13 time=15s
+SUMMARY q=28 k=6 D=6 Dmodk=0 levels=3 orbits=79 collisions=3 classes: 1 3 5 9 11 13 time=3s
+SUMMARY q=28 k=6 D=7 Dmodk=1 levels=3 orbits=131 collisions=0 classes: 1 3 5 9 11 13 time=5s
+SUMMARY q=28 k=6 D=12 Dmodk=0 levels=3 orbits=958 collisions=0 classes: 1 3 5 9 11 13 time=2s
+SUMMARY q=28 k=6 D=13 Dmodk=1 levels=3 orbits=1296 collisions=0 classes: 1 3 5 9 11 13 time=1s
+SUMMARY q=28 k=6 D=18 Dmodk=0 levels=3 orbits=4582 collisions=0 classes: 1 3 5 9 11 13 time=0s
+SUMMARY q=28 k=6 D=19 Dmodk=1 levels=3 orbits=5656 collisions=0 classes: 1 3 5 9 11 13 time=1s
+SUMMARY q=28 k=6 D=24 Dmodk=0 levels=3 orbits=14191 collisions=0 classes: 1 3 5 9 11 13 time=1s
+SUMMARY q=28 k=6 D=25 Dmodk=1 levels=3 orbits=16667 collisions=0 classes: 1 3 5 9 11 13 time=0s
+SUMMARY q=28 k=6 D=30 Dmodk=0 levels=3 orbits=34321 collisions=0 classes: 1 3 5 9 11 13 time=0s
+SUMMARY q=28 k=6 D=31 Dmodk=1 levels=3 orbits=39081 collisions=0 classes: 1 3 5 9 11 13 time=1s
+SUMMARY q=28 k=6 D=36 Dmodk=0 levels=3 orbits=70804 collisions=0 classes: 1 3 5 9 11 13 time=1s
+SUMMARY q=28 k=6 D=37 Dmodk=1 levels=3 orbits=78946 collisions=0 classes: 1 3 5 9 11 13 time=2s
+SUMMARY q=28 k=6 D=42 Dmodk=0 levels=3 orbits=130768 collisions=0 classes: 1 3 5 9 11 13 time=2s
+SUMMARY q=28 k=6 D=43 Dmodk=1 levels=3 orbits=143606 collisions=0 classes: 1 3 5 9 11 13 time=1s
+SUMMARY q=28 k=6 D=48 Dmodk=0 levels=3 orbits=222637 collisions=0 classes: 1 3 5 9 11 13 time=1s
+SUMMARY q=28 k=6 D=49 Dmodk=1 levels=3 orbits=241701 collisions=0 classes: 1 3 5 9 11 13 time=2s
+SUMMARY q=28 k=6 D=54 Dmodk=0 levels=3 orbits=356131 collisions=0 classes: 1 3 5 9 11 13 time=2s
+SUMMARY q=28 k=6 D=55 Dmodk=1 levels=3 orbits=383167 collisions=0 classes: 1 3 5 9 11 13 time=2s
+SUMMARY q=28 k=6 D=60 Dmodk=0 levels=3 orbits=542266 collisions=0 classes: 1 3 5 9 11 13 time=3s
+SUMMARY q=28 k=6 D=61 Dmodk=1 levels=3 orbits=579236 collisions=0 classes: 1 3 5 9 11 13 time=3s
+SUMMARY q=28 k=6 D=66 Dmodk=0 levels=3 orbits=793354 collisions=0 classes: 1 3 5 9 11 13 time=4s
+SUMMARY q=28 k=6 D=67 Dmodk=1 levels=3 orbits=842436 collisions=0 classes: 1 3 5 9 11 13 time=4s
+SUMMARY q=28 k=6 D=72 Dmodk=0 levels=3 orbits=1123003 collisions=0 classes: 1 3 5 9 11 13 time=3s
+SUMMARY q=28 k=6 D=73 Dmodk=1 levels=3 orbits=1186591 collisions=0 classes: 1 3 5 9 11 13 time=4s
+SUMMARY q=30 k=4 D=4 Dmodk=0 levels=4 orbits=9 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=5 Dmodk=1 levels=4 orbits=13 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=8 Dmodk=0 levels=4 orbits=33 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=9 Dmodk=1 levels=4 orbits=41 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=12 Dmodk=0 levels=4 orbits=73 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=13 Dmodk=1 levels=4 orbits=85 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=16 Dmodk=0 levels=4 orbits=129 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=17 Dmodk=1 levels=4 orbits=145 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=20 Dmodk=0 levels=4 orbits=201 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=21 Dmodk=1 levels=4 orbits=221 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=24 Dmodk=0 levels=4 orbits=289 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=25 Dmodk=1 levels=4 orbits=313 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=28 Dmodk=0 levels=4 orbits=393 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=29 Dmodk=1 levels=4 orbits=421 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=32 Dmodk=0 levels=4 orbits=513 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=33 Dmodk=1 levels=4 orbits=545 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=36 Dmodk=0 levels=4 orbits=649 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=37 Dmodk=1 levels=4 orbits=685 collisions=0 classes: 1 7 11 13 time=1s
+SUMMARY q=30 k=4 D=40 Dmodk=0 levels=4 orbits=801 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=41 Dmodk=1 levels=4 orbits=841 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=44 Dmodk=0 levels=4 orbits=969 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=45 Dmodk=1 levels=4 orbits=1013 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=48 Dmodk=0 levels=4 orbits=1153 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=49 Dmodk=1 levels=4 orbits=1201 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=52 Dmodk=0 levels=4 orbits=1353 collisions=0 classes: 1 7 11 13 time=1s
+SUMMARY q=30 k=4 D=53 Dmodk=1 levels=4 orbits=1405 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=56 Dmodk=0 levels=4 orbits=1569 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=57 Dmodk=1 levels=4 orbits=1625 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=60 Dmodk=0 levels=4 orbits=1801 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=61 Dmodk=1 levels=4 orbits=1861 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=64 Dmodk=0 levels=4 orbits=2049 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=65 Dmodk=1 levels=4 orbits=2113 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=68 Dmodk=0 levels=4 orbits=2313 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=69 Dmodk=1 levels=4 orbits=2381 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=72 Dmodk=0 levels=4 orbits=2593 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=73 Dmodk=1 levels=4 orbits=2665 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=76 Dmodk=0 levels=4 orbits=2889 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=77 Dmodk=1 levels=4 orbits=2965 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=80 Dmodk=0 levels=4 orbits=3201 collisions=0 classes: 1 7 11 13 time=1s
+SUMMARY q=30 k=4 D=81 Dmodk=1 levels=4 orbits=3281 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=84 Dmodk=0 levels=4 orbits=3529 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=85 Dmodk=1 levels=4 orbits=3613 collisions=0 classes: 1 7 11 13 time=1s
+SUMMARY q=30 k=4 D=88 Dmodk=0 levels=4 orbits=3873 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=89 Dmodk=1 levels=4 orbits=3961 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=92 Dmodk=0 levels=4 orbits=4233 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=93 Dmodk=1 levels=4 orbits=4325 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=96 Dmodk=0 levels=4 orbits=4609 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=97 Dmodk=1 levels=4 orbits=4705 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=100 Dmodk=0 levels=4 orbits=5001 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=101 Dmodk=1 levels=4 orbits=5101 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=104 Dmodk=0 levels=4 orbits=5409 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=105 Dmodk=1 levels=4 orbits=5513 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=108 Dmodk=0 levels=4 orbits=5833 collisions=0 classes: 1 7 11 13 time=1s
+SUMMARY q=30 k=4 D=109 Dmodk=1 levels=4 orbits=5941 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=112 Dmodk=0 levels=4 orbits=6273 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=113 Dmodk=1 levels=4 orbits=6385 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=116 Dmodk=0 levels=4 orbits=6729 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=117 Dmodk=1 levels=4 orbits=6845 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=120 Dmodk=0 levels=4 orbits=7201 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=121 Dmodk=1 levels=4 orbits=7321 collisions=0 classes: 1 7 11 13 time=1s
+SUMMARY q=30 k=4 D=124 Dmodk=0 levels=4 orbits=7689 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=125 Dmodk=1 levels=4 orbits=7813 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=128 Dmodk=0 levels=4 orbits=8193 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=129 Dmodk=1 levels=4 orbits=8321 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=132 Dmodk=0 levels=4 orbits=8713 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=133 Dmodk=1 levels=4 orbits=8845 collisions=0 classes: 1 7 11 13 time=1s
+SUMMARY q=30 k=4 D=136 Dmodk=0 levels=4 orbits=9249 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=137 Dmodk=1 levels=4 orbits=9385 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=140 Dmodk=0 levels=4 orbits=9801 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=141 Dmodk=1 levels=4 orbits=9941 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=144 Dmodk=0 levels=4 orbits=10369 collisions=0 classes: 1 7 11 13 time=1s
+SUMMARY q=30 k=4 D=145 Dmodk=1 levels=4 orbits=10513 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=148 Dmodk=0 levels=4 orbits=10953 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=149 Dmodk=1 levels=4 orbits=11101 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=152 Dmodk=0 levels=4 orbits=11553 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=153 Dmodk=1 levels=4 orbits=11705 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=156 Dmodk=0 levels=4 orbits=12169 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=157 Dmodk=1 levels=4 orbits=12325 collisions=0 classes: 1 7 11 13 time=1s
+SUMMARY q=30 k=4 D=160 Dmodk=0 levels=4 orbits=12801 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=161 Dmodk=1 levels=4 orbits=12961 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=164 Dmodk=0 levels=4 orbits=13449 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=165 Dmodk=1 levels=4 orbits=13613 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=168 Dmodk=0 levels=4 orbits=14113 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=169 Dmodk=1 levels=4 orbits=14281 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=172 Dmodk=0 levels=4 orbits=14793 collisions=0 classes: 1 7 11 13 time=1s
+SUMMARY q=30 k=4 D=173 Dmodk=1 levels=4 orbits=14965 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=176 Dmodk=0 levels=4 orbits=15489 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=177 Dmodk=1 levels=4 orbits=15665 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=180 Dmodk=0 levels=4 orbits=16201 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=181 Dmodk=1 levels=4 orbits=16381 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=184 Dmodk=0 levels=4 orbits=16929 collisions=0 classes: 1 7 11 13 time=1s
+SUMMARY q=30 k=4 D=185 Dmodk=1 levels=4 orbits=17113 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=188 Dmodk=0 levels=4 orbits=17673 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=189 Dmodk=1 levels=4 orbits=17861 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=192 Dmodk=0 levels=4 orbits=18433 collisions=0 classes: 1 7 11 13 time=1s
+SUMMARY q=30 k=4 D=193 Dmodk=1 levels=4 orbits=18625 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=196 Dmodk=0 levels=4 orbits=19209 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=197 Dmodk=1 levels=4 orbits=19405 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=200 Dmodk=0 levels=4 orbits=20001 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=30 k=4 D=201 Dmodk=1 levels=4 orbits=20201 collisions=0 classes: 1 7 11 13 time=0s
+SUMMARY q=32 k=8 D=8 Dmodk=0 levels=3 orbits=809 collisions=29 classes: 1 3 5 7 9 11 13 15 time=0s
+SUMMARY q=32 k=8 D=9 Dmodk=1 levels=3 orbits=1429 collisions=0 classes: 1 3 5 7 9 11 13 15 time=0s
+SUMMARY q=32 k=8 D=16 Dmodk=0 levels=3 orbits=29857 collisions=4 classes: 1 3 5 7 9 11 13 15 time=1s
+SUMMARY q=32 k=8 D=17 Dmodk=1 levels=3 orbits=41833 collisions=0 classes: 1 3 5 7 9 11 13 15 time=0s
+SUMMARY q=32 k=8 D=24 Dmodk=0 levels=3 orbits=298089 collisions=4 classes: 1 3 5 7 9 11 13 15 time=2s
+SUMMARY q=32 k=8 D=25 Dmodk=1 levels=3 orbits=377469 collisions=0 classes: 1 3 5 7 9 11 13 15 time=2s
+SUMMARY q=32 k=8 D=32 Dmodk=0 levels=3 orbits=1593985 collisions=4 classes: 1 3 5 7 9 11 13 15 time=8s
+SUMMARY q=32 k=8 D=33 Dmodk=1 levels=3 orbits=1909713 collisions=0 classes: 1 3 5 7 9 11 13 15 time=9s
+SUMMARY q=33 k=10 D=10 Dmodk=0 levels=2 orbits=9251 collisions=0 classes: 1 2 4 5 7 8 10 13 14 16 time=0s
+SUMMARY q=33 k=10 D=11 Dmodk=1 levels=2 orbits=16795 collisions=0 classes: 1 2 4 5 7 8 10 13 14 16 time=0s
+SUMMARY q=33 k=10 D=20 Dmodk=0 levels=2 orbits=992351 collisions=0 classes: 1 2 4 5 7 8 10 13 14 16 time=7s
+SUMMARY q=33 k=10 D=21 Dmodk=1 levels=2 orbits=1413919 collisions=0 classes: 1 2 4 5 7 8 10 13 14 16 time=12s
+SUMMARY q=34 k=8 D=8 Dmodk=0 levels=2 orbits=809 collisions=0 classes: 1 3 5 7 9 11 13 15 time=0s
+SUMMARY q=34 k=8 D=9 Dmodk=1 levels=2 orbits=1429 collisions=0 classes: 1 3 5 7 9 11 13 15 time=0s
+SUMMARY q=34 k=8 D=16 Dmodk=0 levels=2 orbits=29857 collisions=0 classes: 1 3 5 7 9 11 13 15 time=1s
+SUMMARY q=34 k=8 D=17 Dmodk=1 levels=2 orbits=41833 collisions=0 classes: 1 3 5 7 9 11 13 15 time=0s
+SUMMARY q=34 k=8 D=24 Dmodk=0 levels=2 orbits=298089 collisions=0 classes: 1 3 5 7 9 11 13 15 time=3s
+SUMMARY q=34 k=8 D=25 Dmodk=1 levels=2 orbits=377469 collisions=0 classes: 1 3 5 7 9 11 13 15 time=3s
+SUMMARY q=34 k=8 D=32 Dmodk=0 levels=2 orbits=1593985 collisions=0 classes: 1 3 5 7 9 11 13 15 time=17s
+SUMMARY q=34 k=8 D=33 Dmodk=1 levels=2 orbits=1909713 collisions=0 classes: 1 3 5 7 9 11 13 15 time=21s
+SUMMARY q=35 k=12 D=12 Dmodk=0 levels=3 orbits=112719 collisions=6 classes: 1 2 3 4 6 8 9 11 12 13 16 17 time=2s
+SUMMARY q=35 k=12 D=13 Dmodk=1 levels=3 orbits=208011 collisions=0 classes: 1 2 3 4 6 8 9 11 12 13 16 17 time=1s
+SUMMARY q=36 k=6 D=6 Dmodk=0 levels=4 orbits=79 collisions=4 classes: 1 5 7 11 13 17 time=0s
+SUMMARY q=36 k=6 D=7 Dmodk=1 levels=4 orbits=131 collisions=0 classes: 1 5 7 11 13 17 time=0s
+SUMMARY q=36 k=6 D=12 Dmodk=0 levels=4 orbits=958 collisions=0 classes: 1 5 7 11 13 17 time=1s
+SUMMARY q=36 k=6 D=13 Dmodk=1 levels=4 orbits=1296 collisions=0 classes: 1 5 7 11 13 17 time=1s
+SUMMARY q=36 k=6 D=18 Dmodk=0 levels=4 orbits=4582 collisions=0 classes: 1 5 7 11 13 17 time=2s
+SUMMARY q=36 k=6 D=19 Dmodk=1 levels=4 orbits=5656 collisions=0 classes: 1 5 7 11 13 17 time=1s
+SUMMARY q=36 k=6 D=24 Dmodk=0 levels=4 orbits=14191 collisions=0 classes: 1 5 7 11 13 17 time=0s
+SUMMARY q=36 k=6 D=25 Dmodk=1 levels=4 orbits=16667 collisions=0 classes: 1 5 7 11 13 17 time=0s
+SUMMARY q=36 k=6 D=30 Dmodk=0 levels=4 orbits=34321 collisions=0 classes: 1 5 7 11 13 17 time=0s
+SUMMARY q=36 k=6 D=31 Dmodk=1 levels=4 orbits=39081 collisions=0 classes: 1 5 7 11 13 17 time=1s
+SUMMARY q=36 k=6 D=36 Dmodk=0 levels=4 orbits=70804 collisions=0 classes: 1 5 7 11 13 17 time=1s
+SUMMARY q=36 k=6 D=37 Dmodk=1 levels=4 orbits=78946 collisions=0 classes: 1 5 7 11 13 17 time=0s
+SUMMARY q=36 k=6 D=42 Dmodk=0 levels=4 orbits=130768 collisions=0 classes: 1 5 7 11 13 17 time=1s
+SUMMARY q=36 k=6 D=43 Dmodk=1 levels=4 orbits=143606 collisions=0 classes: 1 5 7 11 13 17 time=1s
+SUMMARY q=36 k=6 D=48 Dmodk=0 levels=4 orbits=222637 collisions=0 classes: 1 5 7 11 13 17 time=1s
+SUMMARY q=36 k=6 D=49 Dmodk=1 levels=4 orbits=241701 collisions=0 classes: 1 5 7 11 13 17 time=1s
+SUMMARY q=36 k=6 D=54 Dmodk=0 levels=4 orbits=356131 collisions=0 classes: 1 5 7 11 13 17 time=3s
+SUMMARY q=36 k=6 D=55 Dmodk=1 levels=4 orbits=383167 collisions=0 classes: 1 5 7 11 13 17 time=1s
+SUMMARY q=36 k=6 D=60 Dmodk=0 levels=4 orbits=542266 collisions=0 classes: 1 5 7 11 13 17 time=7s
+SUMMARY q=36 k=6 D=61 Dmodk=1 levels=4 orbits=579236 collisions=0 classes: 1 5 7 11 13 17 time=4s
+SUMMARY q=36 k=6 D=66 Dmodk=0 levels=4 orbits=793354 collisions=0 classes: 1 5 7 11 13 17 time=8s
+SUMMARY q=36 k=6 D=67 Dmodk=1 levels=4 orbits=842436 collisions=0 classes: 1 5 7 11 13 17 time=4s
+SUMMARY q=36 k=6 D=72 Dmodk=0 levels=4 orbits=1123003 collisions=0 classes: 1 5 7 11 13 17 time=4s
+SUMMARY q=36 k=6 D=73 Dmodk=1 levels=4 orbits=1186591 collisions=0 classes: 1 5 7 11 13 17 time=7s
+SUMMARY q=38 k=9 D=9 Dmodk=0 levels=2 orbits=2703 collisions=0 classes: 1 3 5 7 9 11 13 15 17 time=0s
+SUMMARY q=38 k=9 D=10 Dmodk=1 levels=2 orbits=4861 collisions=0 classes: 1 3 5 7 9 11 13 15 17 time=0s
+SUMMARY q=38 k=9 D=18 Dmodk=0 levels=2 orbits=170889 collisions=0 classes: 1 3 5 7 9 11 13 15 17 time=2s
+SUMMARY q=38 k=9 D=19 Dmodk=1 levels=2 orbits=241813 collisions=0 classes: 1 3 5 7 9 11 13 15 17 time=3s
+SUMMARY q=38 k=9 D=27 Dmodk=0 levels=2 orbits=2441511 collisions=0 classes: 1 3 5 7 9 11 13 15 17 time=21s
+SUMMARY q=38 k=9 D=28 Dmodk=1 levels=2 orbits=3115585 collisions=0 classes: 1 3 5 7 9 11 13 15 17 time=23s
+SUMMARY q=40 k=8 D=8 Dmodk=0 levels=5 orbits=818 collisions=18 classes: 1 3 7 9 11 13 17 19 time=2s
+SUMMARY q=40 k=8 D=9 Dmodk=1 levels=5 orbits=1429 collisions=0 classes: 1 3 7 9 11 13 17 19 time=1s
+SUMMARY q=40 k=8 D=16 Dmodk=0 levels=5 orbits=29890 collisions=6 classes: 1 3 7 9 11 13 17 19 time=1s
+SUMMARY q=40 k=8 D=17 Dmodk=1 levels=5 orbits=41833 collisions=0 classes: 1 3 7 9 11 13 17 19 time=0s
+SUMMARY q=40 k=8 D=24 Dmodk=0 levels=5 orbits=298162 collisions=6 classes: 1 3 7 9 11 13 17 19 time=2s
+SUMMARY q=40 k=8 D=25 Dmodk=1 levels=5 orbits=377469 collisions=0 classes: 1 3 7 9 11 13 17 19 time=1s
+SUMMARY q=40 k=8 D=32 Dmodk=0 levels=5 orbits=1594114 collisions=6 classes: 1 3 7 9 11 13 17 19 time=8s
+SUMMARY q=40 k=8 D=33 Dmodk=1 levels=5 orbits=1909713 collisions=0 classes: 1 3 7 9 11 13 17 19 time=8s
+SUMMARY q=42 k=6 D=6 Dmodk=0 levels=4 orbits=79 collisions=0 classes: 1 5 11 13 17 19 time=1s
+SUMMARY q=42 k=6 D=7 Dmodk=1 levels=4 orbits=131 collisions=0 classes: 1 5 11 13 17 19 time=1s
+SUMMARY q=42 k=6 D=12 Dmodk=0 levels=4 orbits=958 collisions=0 classes: 1 5 11 13 17 19 time=0s
+SUMMARY q=42 k=6 D=13 Dmodk=1 levels=4 orbits=1296 collisions=0 classes: 1 5 11 13 17 19 time=0s
+SUMMARY q=42 k=6 D=18 Dmodk=0 levels=4 orbits=4582 collisions=0 classes: 1 5 11 13 17 19 time=1s
+SUMMARY q=42 k=6 D=19 Dmodk=1 levels=4 orbits=5656 collisions=0 classes: 1 5 11 13 17 19 time=0s
+SUMMARY q=42 k=6 D=24 Dmodk=0 levels=4 orbits=14191 collisions=0 classes: 1 5 11 13 17 19 time=0s
+SUMMARY q=42 k=6 D=25 Dmodk=1 levels=4 orbits=16667 collisions=0 classes: 1 5 11 13 17 19 time=0s
+SUMMARY q=42 k=6 D=30 Dmodk=0 levels=4 orbits=34321 collisions=0 classes: 1 5 11 13 17 19 time=0s
+SUMMARY q=42 k=6 D=31 Dmodk=1 levels=4 orbits=39081 collisions=0 classes: 1 5 11 13 17 19 time=1s
+SUMMARY q=42 k=6 D=36 Dmodk=0 levels=4 orbits=70804 collisions=0 classes: 1 5 11 13 17 19 time=0s
+SUMMARY q=42 k=6 D=37 Dmodk=1 levels=4 orbits=78946 collisions=0 classes: 1 5 11 13 17 19 time=0s
+SUMMARY q=42 k=6 D=42 Dmodk=0 levels=4 orbits=130768 collisions=0 classes: 1 5 11 13 17 19 time=1s
+SUMMARY q=42 k=6 D=43 Dmodk=1 levels=4 orbits=143606 collisions=0 classes: 1 5 11 13 17 19 time=1s
+SUMMARY q=42 k=6 D=48 Dmodk=0 levels=4 orbits=222637 collisions=0 classes: 1 5 11 13 17 19 time=1s
+SUMMARY q=42 k=6 D=49 Dmodk=1 levels=4 orbits=241701 collisions=0 classes: 1 5 11 13 17 19 time=1s
+SUMMARY q=42 k=6 D=54 Dmodk=0 levels=4 orbits=356131 collisions=0 classes: 1 5 11 13 17 19 time=2s
+SUMMARY q=42 k=6 D=55 Dmodk=1 levels=4 orbits=383167 collisions=0 classes: 1 5 11 13 17 19 time=2s
+SUMMARY q=42 k=6 D=60 Dmodk=0 levels=4 orbits=542266 collisions=0 classes: 1 5 11 13 17 19 time=3s
+SUMMARY q=42 k=6 D=61 Dmodk=1 levels=4 orbits=579236 collisions=0 classes: 1 5 11 13 17 19 time=3s
+SUMMARY q=42 k=6 D=66 Dmodk=0 levels=4 orbits=793354 collisions=0 classes: 1 5 11 13 17 19 time=4s
+SUMMARY q=42 k=6 D=67 Dmodk=1 levels=4 orbits=842436 collisions=0 classes: 1 5 11 13 17 19 time=4s
+SUMMARY q=42 k=6 D=72 Dmodk=0 levels=4 orbits=1123003 collisions=0 classes: 1 5 11 13 17 19 time=6s
+SUMMARY q=42 k=6 D=73 Dmodk=1 levels=4 orbits=1186591 collisions=0 classes: 1 5 11 13 17 19 time=7s
+SUMMARY q=44 k=10 D=10 Dmodk=0 levels=3 orbits=9251 collisions=26 classes: 1 3 5 7 9 13 15 17 19 21 time=1s
+SUMMARY q=44 k=10 D=11 Dmodk=1 levels=3 orbits=16795 collisions=0 classes: 1 3 5 7 9 13 15 17 19 21 time=0s
+SUMMARY q=44 k=10 D=20 Dmodk=0 levels=3 orbits=992351 collisions=6 classes: 1 3 5 7 9 13 15 17 19 21 time=8s
+SUMMARY q=44 k=10 D=21 Dmodk=1 levels=3 orbits=1413919 collisions=0 classes: 1 3 5 7 9 13 15 17 19 21 time=13s
+SUMMARY q=45 k=12 D=12 Dmodk=0 levels=4 orbits=112719 collisions=5 classes: 1 2 4 7 8 11 13 14 16 17 19 22 time=1s
+SUMMARY q=45 k=12 D=13 Dmodk=1 levels=4 orbits=208011 collisions=0 classes: 1 2 4 7 8 11 13 14 16 17 19 22 time=1s
+SUMMARY q=46 k=11 D=11 Dmodk=0 levels=2 orbits=32065 collisions=1 classes: 1 3 5 7 9 11 13 15 17 19 21 time=0s
+SUMMARY q=46 k=11 D=12 Dmodk=1 levels=2 orbits=58785 collisions=0 classes: 1 3 5 7 9 11 13 15 17 19 21 time=1s
+SUMMARY q=48 k=8 D=8 Dmodk=0 levels=5 orbits=818 collisions=3 classes: 1 5 7 11 13 17 19 23 time=0s
+SUMMARY q=48 k=8 D=9 Dmodk=1 levels=5 orbits=1429 collisions=0 classes: 1 5 7 11 13 17 19 23 time=0s
+SUMMARY q=48 k=8 D=16 Dmodk=0 levels=5 orbits=29890 collisions=3 classes: 1 5 7 11 13 17 19 23 time=0s
+SUMMARY q=48 k=8 D=17 Dmodk=1 levels=5 orbits=41833 collisions=0 classes: 1 5 7 11 13 17 19 23 time=0s
+SUMMARY q=48 k=8 D=24 Dmodk=0 levels=5 orbits=298162 collisions=3 classes: 1 5 7 11 13 17 19 23 time=2s
+SUMMARY q=48 k=8 D=25 Dmodk=1 levels=5 orbits=377469 collisions=0 classes: 1 5 7 11 13 17 19 23 time=3s
+SUMMARY q=48 k=8 D=32 Dmodk=0 levels=5 orbits=1594114 collisions=3 classes: 1 5 7 11 13 17 19 23 time=10s
+SUMMARY q=48 k=8 D=33 Dmodk=1 levels=5 orbits=1909713 collisions=0 classes: 1 5 7 11 13 17 19 23 time=12s
+SUMMARY q=50 k=10 D=10 Dmodk=0 levels=4 orbits=9251 collisions=0 classes: 1 3 7 9 11 13 17 19 21 23 time=5s
+SUMMARY q=50 k=10 D=11 Dmodk=1 levels=4 orbits=16795 collisions=4 classes: 1 3 7 9 11 13 17 19 21 23 time=2s
+SUMMARY q=50 k=10 D=20 Dmodk=0 levels=4 orbits=992351 collisions=0 classes: 1 3 7 9 11 13 17 19 21 23 time=10s
+SUMMARY q=50 k=10 D=21 Dmodk=1 levels=4 orbits=1413919 collisions=4 classes: 1 3 7 9 11 13 17 19 21 23 time=17s
+SUMMARY q=54 k=9 D=9 Dmodk=0 levels=4 orbits=2703 collisions=6 classes: 1 5 7 11 13 17 19 23 25 time=4s
+SUMMARY q=54 k=9 D=10 Dmodk=1 levels=4 orbits=4861 collisions=0 classes: 1 5 7 11 13 17 19 23 25 time=4s
+SUMMARY q=54 k=9 D=18 Dmodk=0 levels=4 orbits=170889 collisions=0 classes: 1 5 7 11 13 17 19 23 25 time=3s
+SUMMARY q=54 k=9 D=19 Dmodk=1 levels=4 orbits=241813 collisions=0 classes: 1 5 7 11 13 17 19 23 25 time=3s
+SUMMARY q=54 k=9 D=27 Dmodk=0 levels=4 orbits=2441511 collisions=0 classes: 1 5 7 11 13 17 19 23 25 time=26s
+SUMMARY q=54 k=9 D=28 Dmodk=1 levels=4 orbits=3115585 collisions=0 classes: 1 5 7 11 13 17 19 23 25 time=38s
+SUMMARY q=60 k=8 D=8 Dmodk=0 levels=7 orbits=818 collisions=5 classes: 1 7 11 13 17 19 23 29 time=1s
+SUMMARY q=60 k=8 D=9 Dmodk=1 levels=7 orbits=1429 collisions=0 classes: 1 7 11 13 17 19 23 29 time=1s
+SUMMARY q=60 k=8 D=16 Dmodk=0 levels=7 orbits=29890 collisions=4 classes: 1 7 11 13 17 19 23 29 time=0s
+SUMMARY q=60 k=8 D=17 Dmodk=1 levels=7 orbits=41833 collisions=0 classes: 1 7 11 13 17 19 23 29 time=1s
+SUMMARY q=60 k=8 D=24 Dmodk=0 levels=7 orbits=298162 collisions=4 classes: 1 7 11 13 17 19 23 29 time=2s
+SUMMARY q=60 k=8 D=25 Dmodk=1 levels=7 orbits=377469 collisions=0 classes: 1 7 11 13 17 19 23 29 time=6s
+SUMMARY q=60 k=8 D=32 Dmodk=0 levels=7 orbits=1594114 collisions=4 classes: 1 7 11 13 17 19 23 29 time=10s
+SUMMARY q=60 k=8 D=33 Dmodk=1 levels=7 orbits=1909713 collisions=0 classes: 1 7 11 13 17 19 23 29 time=13s
+DONE

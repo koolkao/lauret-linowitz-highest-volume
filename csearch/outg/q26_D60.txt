@@ -1,0 +1,1 @@
+SUMMARY q=26 k=6 D=60 Dmodk=0 levels=2 orbits=542266 collisions=0 classes: 1 3 5 7 9 11

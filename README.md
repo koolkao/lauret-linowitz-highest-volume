@@ -1,23 +1,48 @@
-# Highest-volume isospectral spherical space forms: the Lauret–Linowitz conjecture for n ≤ 1439 and for odd n (preliminary)
+# Highest-volume isospectral spherical space forms: a proof of the Lauret–Linowitz conjecture and a positive answer to their Question 4.10 (preliminary)
 
-Version 0.1.2 (preliminary, 28 November 2026). Changes from v0.1.0/v0.1.1 are listed at the end.
+Version 0.2.0 (preliminary, 28 November 2026). v0.1.x: Theorems A–C. v0.2.0 adds NOTE.md §§5–8.
 
-## The conjecture
+## The conjecture and the question
 
 E. A. Lauret and B. Linowitz (New York J. Math. 30 (2024) 682–721, after Thm 1.7; restated by Álzaga–Lauret, Rev. Un. Mat.
 Argentina 69 (2026), no. 1, 71–91, §1) conjecture: **for every n ≥ 3, the isospectral non-isometric pairs of (2n−1)-dimensional
-spherical space forms of largest volume are lens spaces.** They prove it when n satisfies certain congruence
-conditions; for 3 ≤ n ≤ 1000 the only open values in both papers are n = 144 and n = 935.
+spherical space forms of largest volume are lens spaces.** Their Question 4.10 asks whether isospectral non-isometric
+(2n−1)-dimensional lens spaces of order q exist with n ≡ −1 (mod φ(q)/2); their computations suggested not.
 
-## Results (see [NOTE.md](NOTE.md))
+## New in v0.2.0
+
+| Result | Statement | Status |
+|---|---|---|
+| Proposition 5.2 | **Question 4.10 has a positive answer**: L(50; 1,1,1,3,3,7,9,9,9,11,13,17,19,19,21,21,21,23,23) and L(50; 1,1,1,3,3,7,7,9,9,11,11,13,19,19,21,21,21,23,23) (n = 19 ≡ −1 mod 10) are isospectral and non-isometric. | exact group-ring check + independent 60-digit check of Ikeda's generating function |
+| Proposition 5.1 | The residue n ≡ 0 is not rigid either: an order-23 pair at n = 22 ≡ 0 (mod 11), hence pairs of order 23 for all n ≡ 0 (mod 11), n ≥ 22. | same checks |
+| Theorem D | A non-cyclic group of order ≤ 66 never carries a highest-volume isospectral pair: any isospectral non-isometric pair with such a group yields a lens pair of smaller order (cyclic reduction lemma; Wolf's classification). | paper proof + group computations |
+| Theorem E | **The conjecture holds for every even n ≥ 4.** | paper proof + computer checks |
+| Main Theorem (§8) | **The Lauret–Linowitz conjecture holds for every n ≥ 3**: odd n by Theorem B plus the staircase pairs, and Proposition 5.2 for the residual odd n ≡ −1 (mod 32760). | paper proof + computer checks |
+
+Exact C searches (`csearch/`) found no Question 4.10 pairs for prime q ≤ 31 in the ranges searched (NOTE §5).
+
+## v0.1 results (see [NOTE.md](NOTE.md))
 
 | Result | Statement | Status |
 |---|---|---|
 | Theorem A | For every prime q ≥ 11, explicit "staircase" pairs of isospectral non-isometric lens spaces of order q exist in every dimension 2n − 1 with n mod (q−1)/2 ∉ {0, −1} (above an explicit threshold). The two excluded classes are exactly those of [LL24, Question 4.10] (and its companion), which **remains open**; numerics support rigidity there. | paper proof; the core trace identity is **Lean-checked** ([lean/](lean/), Lean v4.33.1 / Mathlib 0df444a, axioms propext, Classical.choice, Quot.sound) |
 | Theorem B | If n ≥ 3 is odd, every non-cyclic group acting freely and orthogonally on S^{2n−1} has order ≥ (2p+1)p², p the least prime factor of n (so ≥ 63). | paper proof |
-| Theorem C | The conjecture holds: for all 3 ≤ n ≤ 1439 (**new: n = 144**, via an order-23 lens pair; n = 935 follows from Theorem B together with Lauret–Linowitz's own order-≤ 64 lens search, and we give an explicit order-29 witness); for every odd n, except possibly some n > e^998000 whose least prime factor exceeds 10^6; for every odd n under GRH; and for every even n outside the classes n ≡ 0, 1440, 1584, 3024 (mod 3960), which are **left open by this proof**. | paper proof + computer checks ([code/](code/)) |
+| Theorem C | The conjecture holds: for all 3 ≤ n ≤ 1439 (**new: n = 144**, via an order-23 lens pair; n = 935 follows from Theorem B together with Lauret–Linowitz's own order-≤ 64 lens search, and we give an explicit order-29 witness); for every odd n, except possibly some n > e^998000 whose least prime factor exceeds 10^6; for every odd n under GRH; and for every even n outside the classes n ≡ 0, 1440, 1584, 3024 (mod 3960), which were left open by v0.1 and are settled in v0.2.0 (Theorem E). | paper proof + computer checks ([code/](code/)) |
 
-## Review status (honest scope)
+## Review status of v0.2.0 (honest scope)
+
+- Propositions 5.1 and 5.2: a fresh Fable referee wrote and ran its own exact check (eigenvalue-multiplicity counts
+  N_k for all k up to the polynomial bound) and found both pairs isospectral and non-isometric: CORRECT
+  ([reviews/fable-referee-v0.2-props-5.1-5.2.md](reviews/fable-referee-v0.2-props-5.1-5.2.md)).
+- The §8 deduction (Main Theorem from Theorems B, C, E and Proposition 5.2): Gemini 4 Neon referee, CORRECT
+  ([reviews/gemini-4-neon-referee-v0.2-main-theorem.md](reviews/gemini-4-neon-referee-v0.2-main-theorem.md)).
+- Theorem D (§6), Theorem E (§7) and Proposition 5.1: a fresh Fable referee re-derived the arguments, re-enumerated Wolf's
+  types for order ≤ 66, and recomputed Proposition 5.1 and the Theorem E arithmetic: OVERALL CORRECT (expository fixes applied)
+  ([reviews/fable-referee-v0.2-theorems-D-E.md](reviews/fable-referee-v0.2-theorems-D-E.md)).
+- Not yet done for v0.2.0: Astra review, full novelty check (a web search found no prior answer to Question 4.10).
+- Paper only, not in Lean: everything except Theorem A's core identity.
+
+## Review status of v0.1 (honest scope)
 
 - Two independent fresh-context referees (Fable; Gemini 4 Neon): **OVERALL CORRECT WITH FIXES**, nothing fatal;
   all fixes applied ([reviews/](reviews/)).
@@ -49,6 +74,10 @@ isospectrality check with a common clearing exponent R; `run_q23_n144_R14.out`, 
 `run_q16_n5.out`), `code/linnik.py` ((L_p) for p < 10^6, M(1201) > 10^65, primorial(< 10^6) > 2^1440000;
 `run_linnik_1e6.out`). The floating-point searches (`lens.py`, `lens2.py`, `lensD.py`, `lensDtop.py`, `irred.py`,
 `sweep.py`, `sweepD.py`) give evidence only, not certified negative results.
+
+## Changes in v0.2.0
+
+- New §5 (Propositions 5.1, 5.2 and the exact C searches), §6 (Theorem D), §7 (Theorem E). New scripts: `code/classify66.py`, `groups66.py`, `classes47.py`, `classes_even.py`, `q23n22_check.py`, `q50n19_check.py`, `ikeda275.py`; `csearch/` (C searches, sweep logs, exact re-checks in `run_verify.out`).
 
 ## Changes in v0.1.2
 

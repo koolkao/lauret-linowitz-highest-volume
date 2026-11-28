@@ -1,6 +1,6 @@
-# Highest-volume isospectral spherical space forms: the Lauret–Linowitz conjecture for all n ≤ 1439, for odd n (unconditionally below e^{998000}, in general under GRH), and explicit lens space pairs in every residue class except 0 and −1
+# Highest-volume isospectral spherical space forms: a proof of the Lauret–Linowitz conjecture (all n ≥ 3) and a positive answer to Lauret–Linowitz Question 4.10
 
-Version 0.1.2 (preliminary), 28 Nov 2026. Paper proofs plus computer checks (scripts and run logs in `code/`, Lean in `lean/`).
+Version 0.2.0 (preliminary), 28 Nov 2026 (v0.1.x: Theorems A–C; v0.2.0 adds §§5–8). Paper proofs plus computer checks (scripts and run logs in `code/`, Lean in `lean/`).
 
 ## 0. Setting and the questions
 
@@ -35,11 +35,17 @@ n ≡ −1 (mod φ(q)/2)? (Their computations suggest not.)
   they are rigid (§5).
 * Theorem B (parity): if n ≥ 3 is odd, every non-cyclic group acting freely and orthogonally on S^{2n−1} has order
   ≥ (2p + 1)p², p the least prime factor of n (≥ 63 always).
-* Theorem C: the conjecture holds for all 3 ≤ n ≤ 1439 (new: n = 144, by an order-23 pair; n = 935 follows from
+* **New in v0.2.0.** Proposition 5.1: an isospectral non-isometric pair of order 23 at n = 22 ≡ 0 (mod 11), so
+  the residue 0 is not rigid; Proposition 5.2: an order-50 pair at n = 19 ≡ −1 (mod 10), **a positive answer to
+  [LL24, Question 4.10]** (for prime q ≤ 31 our exact searches still find no such pairs). Theorem D:
+  non-cyclic groups of order ≤ 66 never carry highest-volume isospectral pairs (cyclic reduction lemma).
+  **Theorem E: the conjecture holds for every even n.** **Main Theorem (§8): with Theorem B and Proposition 5.2
+  (which covers the odd n ≡ −1 mod 32760 left by the staircase), the conjecture holds for every n ≥ 3.**
+* Theorem C (v0.1): the conjecture holds for all 3 ≤ n ≤ 1439 (new: n = 144, by an order-23 pair; n = 935 follows from
   Theorem B together with LL24's order-≤ 64 lens search, and we give an explicit order-29 witness); for every odd n except
   possibly some n with least prime factor > 10^6 and n + 1 divisible by every prime below 10^6 (so n > e^{998000});
   for every odd n ≥ 3 under GRH; and for every even n outside the four classes n ≡ 0, 1440, 1584, 3024 (mod 3960),
-  which are left open by this proof.
+  which were left open by v0.1 and are settled by Theorem E.
 
 ## 1. Reformulation for prime q
 
@@ -214,39 +220,191 @@ already a contradiction (S(q_p, n) holds as in Step 4). Also 2 | n + 1. Hence θ
 θ(x) > x(1 − 1/log x) for x ≥ 41 [RS62], so θ(L) > 0.9L; L ≥ n^{1/4}/(6 log n), and n^{1/4}/(log n)² is increasing
 for n > e^8, while n^{1/4} > 14 (log n)² at n = 10^{65}; so 0.9L > log(n + 1) for all n > 10^{65}. Contradiction. ∎
 
-## 5. Question 4.10: evidence for rigidity at n ≡ 0, −1 (mod k)
+## 5. The two exceptional residues: n ≡ −1 (Question 4.10) and n ≡ 0 (mod k) — both occur
 
-For composite q, Ikeda's sum splits by e = q/gcd(l, q) into "levels" e | q, e ≥ 3; the poles of different
-levels are disjoint, so isospectrality means equality level by level, and each level has the form (1.1) with
-(ℤ/e)^×/±1 in place of G (multiplicities pushed forward mod e). By (1.1) a lens pair at n corresponds to a collision T(a) = T(a′) in degree D ≡ −n (mod k); so the claim
-"no pairs at n ≡ 0, −1" is "T is injective on G-orbits in degrees D ≡ 0, 1 (mod k)". Computations (code/lensD.py,
-all multisets a, all levels, **double-precision floating point** with separation margins reported; collisions
-re-checked exactly with code/exact.py). This table is floating-point evidence only: an exact recheck certifies a
-reported collision, but a collision missed by the floating-point filter would not be recovered; it is not a
-certified exhaustive negative result. Scope: no collision at D ≡ 0, 1 for D ≤ D_max excludes pairs at n ≡ 0, −1 only
-among lens spaces with deficit D = k·max N − n ≤ D_max (and, by Theorem 4.6 of [LL24] read backwards, their
-shifts by 𝟙); it does not cover all lens spaces in any dimension beyond the smallest ones. "Injective" below
-means injective on G-orbits modulo shifts by 𝟙:
+For composite q, Ikeda's sum splits by e = q/gcd(l, q) into "levels" e | q; the poles of different levels are
+disjoint, so isospectrality means equality level by level, and each level e ≥ 3 with φ(e) > 2 has the form (1.1)
+with (ℤ/e)^×/±1 in place of G (deficits pushed forward mod e, clearing exponent R·φ(q)/φ(e)); levels with
+φ(e) ≤ 2 agree automatically for spaces of the same dimension. By (1.1) a lens pair at n corresponds to a
+collision T(a) = T(a′) (all levels) in degree D = k·R − n ≡ −n (mod k) with a common clearing exponent R. The
+searches below use R = max N = max N′ (min a = min a′ = 0); pairs with max N ≠ max N′ (possible only if the leading
+pole coefficients cancel) are outside their scope. This affects only the scope of the negative search results.
 
-| q | k | degrees D checked | collisions at D ≡ 0, 1 (mod k) |
-|---|---|---|---|
-| 11 | 5 | 1–20 | none |
-| 13 | 6 | 1–17 | none |
-| 17 | 8 | 1–17 | none |
-| 19 | 9 | 1–12 | none |
-| 15, 16, 20, 21, 22 | 4, 4, 4, 6, 5 | up to 21–30 | none |
+**Proposition 5.1 (the class n ≡ 0 is not rigid).** For q = 23 (k = 11) the lens spaces
+L(23; 1,1,1,2,2,3,3,5,5,5,6,6,7,7,8,8,9,9,10,10,11,11) and L(23; 1,1,1,2,3,3,4,5,5,5,6,6,6,7,7,8,8,9,9,10,10,11)
+(n = 22 ≡ 0 mod 11, dimension 43) are isospectral and non-isometric. Consequently (LL24 Thm 4.6, adding
+t(23) r times) there are isospectral non-isometric lens spaces of order 23 in every dimension 2n − 1 with
+n ≡ 0 (mod 11), n ≥ 22.
 
-The stronger statement "every collision with D ≥ k is a shift a + 𝟙" holds for q = 11, 13, 19 in these ranges
-but fails for q = 17 (D = 10). The composite q = 16 has collisions at the top level alone in degrees ≡ 1 (mod 4)
-that the lower levels remove.
+*Proof.* In deficit form (R = 3, classes listed as 1, 5, 2, 10, 4, 3, 8, 6, 7, 11, 9) the deficits are
+a = (0,0,1,1,3,1,1,1,1,1,1), a′ = (0,0,2,1,2,1,1,0,1,2,1), D = 11. Isospectrality was checked in exact
+arithmetic (code/exact.py, all levels, group ring ℤ[C_23]; also for R = 4, 5) and independently with 60-digit
+evaluation of Ikeda's F at random points (code/q23n22_check.py); non-isometry: the multisets of classes are not
+related by any unit (exact.py's isometry test, which is the criterion of §0). ∎
 
-Consequence for the open even classes. If Question 4.10 and its n ≡ 0 analogue have negative answers for all
-q ≤ 23 (including composite q), then for n ≡ 0, 1440, 1584, 3024 (mod 3960) there is no lens pair of order
-≤ 23, for each such n the least lens order is ≤ q(n) := the least prime q with S(q, n) (q(n) ≤ 31 unless
-n ≡ 0, 25200 (mod 27720), e.g. q(1440) = q(1584) = 29, q(3024) = 31), and the conjecture at n is decided by the
-non-cyclic groups of orders 24 to q(n) acting freely on S^{4m−1} (orders 24: SL(2,3), Q8 × C3, Q24, C3 ⋊ C8;
-28: Q28 ≅ C7 ⋊ C4; none of orders 25–27, 29–31) and the lens spaces of orders 24 to q(n): a finite question for
-each n.
+**Proposition 5.2 (Question 4.10 has a positive answer).** For q = 50 (φ(q)/2 = 10) the lens spaces
+L(50; 1,1,1,3,3,7,9,9,9,11,13,17,19,19,21,21,21,23,23) and L(50; 1,1,1,3,3,7,7,9,9,11,11,13,19,19,21,21,21,23,23)
+(n = 19 ≡ −1 mod 10, dimension 37) are isospectral and non-isometric. Hence (LL24 Thm 4.6) there are isospectral
+non-isometric lens spaces of order 50 in every dimension 2n − 1 with n ≡ 9 (mod 10), n ≥ 19.
+
+*Proof.* Deficit form (classes 1, 3, 7, 9, 11, 13, 17, 19, 21, 23; R = 3): a = (0,1,2,0,2,2,2,1,0,1),
+a′ = (0,1,1,1,1,2,3,1,0,1), D = 11 ≡ 1 (mod 10). Isospectrality: exact group-ring check of all levels
+e ∈ {5, 10, 25, 50} (code/exact.py via csearch/verify.py, run_verify.out) and, independently, 60-digit evaluation of
+Ikeda's F at four random points (relative differences < 10^{−60}; code/q50n19_check.py, run_q50n19_check.out).
+Non-isometry: no unit t mod 50 maps the second parameter multiset to ± the first (same script). ∎
+
+The search found further Question 4.10 pairs of order 50 (D = 11: n = 19, 29; D = 21: n = 29, 39), and none for any
+other q in the ranges below; in particular none for prime q. So the "curious fact" behind Question 4.10 holds in
+our prime-q ranges but fails for composite q = 50, and it fails for the residue 0 already at the prime q = 23. Composite orders behave the same way:
+the search below finds isospectral non-isometric lens spaces at n ≡ 0 (mod φ(q)/2) for q = 27 (n = 18), 28 (n = 6),
+32 (n = 8), 35 (n = 24), 36 (n = 6), 40, 44, 45, 46, 48, 54, 60, all re-checked exactly (csearch/verify.py → code/exact.py).
+
+**Search (C, `csearch/lenscol.c` for prime q, `csearch/lenscolg.c` for all q).** All deficits a with
+min a = 0 and |a| = D up to the unit action, fingerprinted by T_e(a)(t_0) mod three primes p ≡ 1 (mod q) near
+2^61 (every level e); equal polynomials give equal fingerprints, so no collision is missed, and every
+fingerprint collision is re-checked exactly. Timings are in csearch/sweep.log, sweepg.log (largest run: q = 31,
+D = 16, 9.7·10^6 orbits, 70 s).
+
+| q | k | D ≡ 0, 1 (mod k) checked | collisions at D ≡ 1 (Question 4.10) | collisions at D ≡ 0 |
+|---|---|---|---|---|
+| 11 | 5 | D ≤ 151 | none | none |
+| 13 | 6 | D ≤ 61 | none | none |
+| 17 | 8 | D ≤ 33 | none | none |
+| 19 | 9 | D ≤ 28 | none | none |
+| 23 | 11 | D ≤ 23 | none | **D = 11** (Prop. 5.1) |
+| 29, 31 | 14, 15 | D ≤ 15, 16 | none | none |
+| composite 15–60 (25 values, see sweepg.log) | | D up to a size cap (≥ 12) | **q = 50** (D = 11, 21; Prop. 5.2); none otherwise | q = 27, 28, 32, 35, 36, 40, 44, 45, 46, 48, 54, 60 |
+
+Scope: "none" means no pair among lens spaces whose deficit degree D = k·max N − n is in the range checked; this
+is evidence, not a proof, of Question 4.10 for these q. (The v0.1 floating-point table is superseded; the new
+search is exact up to the stated scope.)
+
+## 6. Theorem D: non-cyclic groups of order ≤ 66 never give highest-volume pairs
+
+Let Γ act freely on S^{2n−1} through a real representation ρ; write S_e(Γ, ρ) = Σ_{γ ∈ Γ, ord γ = e}
+det(1 − zρ(γ))^{−1}.
+
+**Lemma 6.1 (levels).** Two space forms S^{2n−1}/ρ(Γ), S^{2n−1}/ρ′(Γ′) are isospectral iff |Γ| = |Γ′| and
+S_e(Γ, ρ) = S_e(Γ′, ρ′) for every e. In particular isospectral groups have the same number of elements of each
+order (S_e(0) = #{γ : ord γ = e}).
+
+*Proof.* Freeness makes every eigenvalue of ρ(γ) a primitive ord(γ)-th root of unity, so S_e is a rational
+function vanishing at ∞ with poles only at primitive e-th roots of unity; Ikeda's generating function is
+(1 − z²)/|Γ| · Σ_e S_e, and partial fractions are unique; |Γ| is read off from the e = 1 term
+(1 − z)^{−2n}/|Γ| (or from the volume). ∎ In particular Γ′ is cyclic iff Γ is (an element of order |Γ| exists).
+
+For e with φ(e) ≤ 2 (e ∈ {1, 2, 3, 4, 6}) the eigenvalues of ρ(γ), ord γ = e, are forced (the primitive e-th
+roots, each conjugate pair with multiplicity n), so S_e(Γ, ρ) = #{ord e}·(fixed function of n).
+
+**Lemma 6.2 (cyclic reduction).** Let Γ be non-cyclic and Z < Γ cyclic such that
+(R1) the character of every free real representation of Γ vanishes off Z;
+(R2) for each e | exp(Z) with φ(e) > 2 there is c_e > 0 with S_e(Γ, ρ) = c_e·S_e(Z, ρ|_Z) for all free ρ;
+(R3) every automorphism α of Z equals ±ψ|_Z for some ψ ∈ Aut(Γ) with ψ(Z) = Z.
+If S^{2n−1}/ρ(Γ) and S^{2n−1}/ρ′(Γ) are isospectral and non-isometric, then so are the lens spaces
+S^{2n−1}/ρ(Z) and S^{2n−1}/ρ′(Z), of order |Z| < |Γ|.
+
+*Proof.* By Lemma 6.1, (R2) and the remark above, S_e(Z, ρ|_Z) = S_e(Z, ρ′|_Z) for all e | exp(Z), so the lens
+spaces are isospectral. If they were isometric, ρ′|_Z ≅ ρ|_Z∘α for some α ∈ Aut(Z) [isometry criterion for
+space forms, e.g. CL26 §2.1]; write α = εψ|_Z. Then (ρ′∘ψ^{−1})|_Z ≅ ρ|_Z∘(ε·id) ≅ ρ|_Z (a real character
+satisfies χ(z^{−1}) = χ(z)). By (R1) the characters of ρ and ρ′∘ψ^{−1} (both free) agree on all of Γ, so
+ρ ≅ ρ′∘ψ^{−1} over ℝ and the space forms are isometric, a contradiction. ∎
+
+**Lemma 6.3 (where (R1)–(R3) hold).**
+(a) Type I, Γ = H_d(m, n′, r) with d ≥ 2 and g := gcd(d, n′/d) ∈ {1, 2, 3, 4, 6}, Z = ⟨A, B^d⟩ (order mn′/d).
+(b) Γ = Q_{2^a} × C_m (a ≥ 3, m odd; m = 1 allowed), Z = ⟨x⟩ × C_m with ⟨x⟩ the cyclic subgroup of index 2 in
+the generalized quaternion group Q_{2^a}.
+(c) Dicyclic Γ = Q_{4m} = ⟨a, b | a^{2m} = 1, b² = a^m, bab^{−1} = a^{−1}⟩ (m ≥ 2), Z = ⟨a⟩.
+
+*Proof.* (c) Every element off Z is a^j b with (a^j b)² = a^m, the unique involution, which acts as −I; so ρ(a^j b)
+has eigenvalues ±i, each of multiplicity n: trace 0 (R1) and det(1 − zρ) = (1 + z²)^n, a level with φ(4) = 2,
+so c_e = 1 for φ(e) > 2 (R2). For u ∈ (ℤ/2m)^× (u odd), a ↦ a^u, b ↦ b is an automorphism (R3).
+(a) Z is normal of index d and all free irreducibles are induced from characters of Z [Wo, §5.5; CL26 §2]; so
+characters vanish off Z (R1). For γ = A^iB^j ∉ Z (d ∤ j), the image of γ in Γ/⟨A⟩ ≅ C_{n′} has order
+n′/gcd(j, n′), which does not divide n′/d; as gcd(m, n′) = 1, ord γ ∤ exp(Z) = mn′/d. So every element of order
+e | exp(Z) lies in Z and c_e = 1 (R2). Aut(Z) = (ℤ/m)^× × (ℤ/(n′/d))^×. Given (s, u), choose ε = ±1 with
+εu ≡ 1 (mod g) (possible as every unit mod g is ±1 for g ∈ {1,2,3,4,6}) and t ≡ 1 (mod d), t ≡ εu (mod n′/d)
+(compatible mod g); every prime of n′ divides n′/d (by (I.4)), so t is a unit mod n′. Then ψ: A ↦ A^{εs},
+B ↦ B^t is an automorphism (BA^{εs}B^{−1} = (A^{εs})^r; B^t A B^{−t} = A^{r^t} = A^r as t ≡ 1 mod d) with
+ψ|_Z = ε·(s, u) (R3).
+(b) The free irreducibles are σ ⊗ χ, σ a faithful 2-dimensional irreducible of Q_{2^a} and χ a faithful
+character of C_m. Elements off Z are (y, c), y ∈ Q_{2^a} ∖ ⟨x⟩, of order 4·ord c; σ(y) has eigenvalues ±i, trace 0
+(R1), and the same eigenvalues as σ(x′) and σ(x′^{−1}) for the elements x′^{±1} of order 4 in ⟨x⟩, for every σ.
+For e = 4e′ with φ(e) > 2 the elements of order e are (x′^{±1}, c) ∈ Z and (y, c) ∉ Z (ord c = e′), so
+S_e(Γ) = (1 + 2^{a−2})·S_e(Z); all other elements of Γ of order dividing exp(Z) lie in Z (R2). Aut(Z) =
+(ℤ/2^{a−1})^× × (ℤ/m)^×, and x ↦ x^u, y ↦ y (u odd) extends to Aut(Q_{2^a}), times power maps on C_m (R3). ∎
+
+**Proposition 6.4 (groups of order ≤ 66).** The non-cyclic groups of order ≤ 66 acting freely and orthogonally on
+some sphere are, by Wolf's Types I–VI ([Wo, Ch. 6–7]; parameters as in [LL24, (4.3)–(4.6)]; Types III and IV have
+orders 8mn′ and 16mn′ with 3 | n′ odd, Types V–VI contain SL(2,5)):
+* Type I: H_2(m, 4, −1) = Q_{4m} for m = 3, 5, 7, 9, 11, 13, 15; H_2(3, 8, −1), H_2(5, 8, −1), H_4(5, 8, 2),
+  H_2(7, 8, −1), H_2(3, 16, −1), H_2(3, 20, −1), H_2(5, 12, −1), H_3(7, 9, 2); all with g = gcd(d, n′/d) ∈ {2, 3};
+* Type II: Q_{2^a} × C_m (Q8, Q16, Q32, Q64, Q8×C3, Q8×C5, Q8×C7, Q16×C3), dicyclic Q_{4m} (m = 6, 10, 12, 14), and
+  C3 ⋊ Q16 with kernel Q8 (order 48);
+* Type III: SL(2,3) (order 24); Type IV: the binary octahedral group O* (order 48).
+(code/classify66.py enumerates all parameter tuples; code/groups66.py builds every group from a free
+representation and checks freeness and the order statistics below.)
+
+**Theorem D.** Let Γ be non-cyclic of order ≤ 66 acting freely on S^{2n−1}. If S^{2n−1}/ρ(Γ) is isospectral to a
+non-isometric spherical space form, then there is an isospectral non-isometric pair of lens spaces of dimension
+2n − 1 and order < |Γ|. Hence, if some isospectral non-isometric lens pair of order ≤ 67 exists in dimension
+2n − 1, every highest-volume isospectral non-isometric pair in that dimension consists of lens spaces.
+
+*Proof.* Let S^{2n−1}/ρ′(Γ′) be the partner. By Lemma 6.1 (or [LL24, Prop 4.3]) |Γ′| = |Γ| and Γ′ is non-cyclic, so Γ′ is in
+the list of Proposition 6.4. Groups of the same order in that list that are not isomorphic have different numbers
+of elements of some order (code/groups66.py output; tuples with equal statistics are isomorphic: Q_{4m} as
+Type I or II, H_4(5,8,2) ≅ H_4(5,8,3) and H_3(7,9,2) ≅ H_3(7,9,4) by [CL26, Prop 2.5], and the two Type II tuples
+of C3 ⋊ Q16 differ by the automorphism B ↦ B, R ↦ BR of Q16), so by Lemma 6.1 Γ′ ≅ Γ. Then:
+SL(2,3) has a unique free complex irreducible (the natural one; σ⊗ω^{±1} have the eigenvalue 1 on elements of
+order 3), and C3 ⋊ Q16 (kernel K = C3 × Q8) has a unique one (Ind_K(σ⊗ω), since the elements outside K swap
+σ⊗ω and σ⊗ω̄): in both cases there is one space form per dimension, contradiction. For O*, the free irreducibles
+are σ and σ′ = σ⊗sgn (sgn: O* → O*/T* = C2), and ψ(γ) = sgn(γ)γ is an automorphism with σ∘ψ = σ′; for
+ρ_ℂ = xσ + yσ′, the 12 elements of order 8 give S_8 = 6[P_1^{−x}P_3^{−y} + P_3^{−x}P_1^{−y}], P_u =
+(1 − zζ_8^u)(1 − zζ_8^{−u}), whose pole order at ζ_8^{−1} is max(x, y); with x + y = n fixed this determines
+{x, y}, so the forms are isometric, contradiction. Every other group satisfies (a), (b) or (c) of Lemma 6.3, and
+Lemma 6.2 gives the lens pair of order |Z| < |Γ|. For the last sentence: let q* ≤ 67 be the least order of an
+isospectral non-isometric pair; groups of order 67 are cyclic, and a non-cyclic pair of order q* ≤ 66 would give
+a lens pair of smaller order. ∎
+
+Remark 6.5. Lemma 6.3(a) fails exactly for Type I groups with g ∉ {1, 2, 3, 4, 6}, the smallest being Ikeda's
+H_5(11, 25, 3) of order 275: its two Aut-classes of free real irreducibles R_1, R_2 are Galois conjugate, and
+Galois conjugation preserves Ikeda's generating function (the eigenvalues of ρ^σ(γ) are those of ρ(γ^s)), so
+(N·R_1, N·R_2) is an isospectral non-isometric pair in every dimension 10N − 1 (checked numerically and by
+enumerating Aut in code/ikeda275.py). The reduction to lens pairs of order < 275 in Theorem C is therefore
+necessary whenever 5 | n.
+
+## 7. Theorem E: the conjecture for every even n
+
+**Theorem E.** For every even n ≥ 4 the isospectral non-isometric pairs of (2n − 1)-dimensional spherical space
+forms of largest volume are lens spaces.
+
+*Proof.* By Theorem D it suffices to find an isospectral non-isometric lens pair of order ≤ 67 in dimension
+2n − 1. If 11 | n and n ≥ 22, Proposition 5.1 gives one of order 23. Otherwise use Corollary A with primes
+11 ≤ q ≤ 67. For n ≥ 33² = 1089 the condition S(q, n) depends only on n mod k_q. With the primes q ≤ 47
+(k ∈ {5, 6, 8, 9, 11, 14, 15, 18, 20, 21, 23}, lcm 637560) the even residues failing for all of them are
+0, 191520, 249480, 579600 (mod 637560) (code/classes47.py); the first and third are ≡ 0 (mod 11) (handled
+above); the other two are ≡ 0 (mod 3) and ≡ 10 (mod 11), so n ≡ 21 (mod 33) and S(67, n) holds (k_67 = 33,
+21 ∈ [1, 31]). All even 4 ≤ n ≤ 2·10^5 are covered by these witnesses by direct computation
+(code/classes_even.py). ∎
+
+**Corollary (updated Theorem C).** The Lauret–Linowitz conjecture holds for every even n ≥ 4, for every odd n
+except possibly odd n > e^{998000} of the special form in Theorem C(3), and, under GRH, for every n ≥ 3. In
+particular it holds for all 3 ≤ n ≤ e^{998000}.
+
+
+## 8. Main Theorem: the Lauret–Linowitz conjecture holds for every n ≥ 3
+
+**Main Theorem.** For every n ≥ 3, the isospectral non-isometric pairs of (2n − 1)-dimensional spherical space forms
+of largest volume are lens spaces.
+
+*Proof.* Even n: Theorem E. Odd n: by Corollary B (Theorem B) it suffices to find an isospectral non-isometric lens
+pair of order q < (2p + 1)p², p the least prime factor of n; note (2p + 1)p² ≥ 63. For 3 ≤ n ≤ 2·10^5 this was done
+in the proof of Theorem C (code/cover_noLL.py; n = 5 by the order-16 pair). Let n > 2·10^5 be odd. If S(41, n)
+holds, Corollary A gives a pair of order 41 < 63. Otherwise, since k_41 = 20 and n ≥ 20², n mod 20 ∈ {0, 19}; n is
+odd, so n ≡ 19 (mod 20), n ≡ 9 (mod 10), and Proposition 5.2 gives a pair of order 50 < 63. ∎
+
+So parts 3 and 4 of Theorem C (the e^{998000} cutoff and GRH) are no longer needed; they are kept as a record of v0.1.
+The only computational inputs are the exact checks of Propositions 5.1–5.2, the finite coverage checks, and the
+group computations of §6.
 
 ## References
 - [AL25] A. Álzaga, E. A. Lauret, Isospectral spherical space forms and orbifolds of highest volume, Rev. Un. Mat. Argentina 69 (2026), no. 1, 71–91, doi:10.33044/revuma.4943;

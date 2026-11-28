@@ -1,0 +1,3 @@
+primes <= 47 M = 637560 #failing even residues: 2 [191520, 579600]
+even n <= 200000 uncovered with primes <= 67 + q23 family: []
+remaining classes have n ≡ 21 mod 33: S(67,n) for n >= 1089

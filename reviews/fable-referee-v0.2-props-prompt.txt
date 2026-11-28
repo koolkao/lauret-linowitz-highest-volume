@@ -1,0 +1,11 @@
+You are a fresh, skeptical referee. Claim: (1) The lens spaces L(50; 1,1,1,3,3,7,9,9,9,11,13,17,19,19,21,21,21,23,23) and
+L(50; 1,1,1,3,3,7,7,9,9,11,11,13,19,19,21,21,21,23,23) (dimension 37, n = 19) are isospectral (Laplacian on functions) and
+not isometric; this answers positively Lauret–Linowitz (NYJM 2024) Question 4.10: "Are there isospectral non-isometric
+(2n−1)-dim lens spaces of order q with n ≡ −1 (mod φ(q)/2)?" (here φ(50)/2 = 10, 19 ≡ −1). (2) L(23; 1,1,1,2,2,3,3,5,5,5,6,6,7,7,8,8,9,9,10,10,11,11)
+and L(23; 1,1,1,2,3,3,4,5,5,5,6,6,6,7,7,8,8,9,9,10,10,11) (n = 22 ≡ 0 mod 11) are isospectral and non-isometric.
+Use: Ikeda's criterion — L(q;s), L(q;s') are isospectral iff F_s(z) = F_s'(z), F_s(z) = sum_{l=0}^{q-1} prod_j 1/((z − ξ^{l s_j})(z − ξ^{−l s_j})),
+ξ = e^{2πi/q}; isometric iff s' is, up to permutation and signs, t·s mod q for a unit t. WRITE YOUR OWN independent check
+(do not trust any provided code): e.g. exact arithmetic — clear denominators and compare as elements of Q(ξ)(z) or compare
+rational functions exactly via sympy/cyclotomic integer arithmetic, or high-precision evaluation at many points plus an
+exact argument. Run it with python3. Report: verdict for (1) and (2): CORRECT / WRONG, with what you computed.
+Final line: "OVERALL: CORRECT" or "OVERALL: WRONG".

@@ -1,0 +1,103 @@
+SUMMARY q=11 k=5 D=5 Dmodk=0 classes=25 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=0s
+SUMMARY q=11 k=5 D=6 Dmodk=1 classes=41 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=0s
+SUMMARY q=11 k=5 D=10 Dmodk=0 classes=175 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=0s
+SUMMARY q=11 k=5 D=11 Dmodk=1 classes=231 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=0s
+SUMMARY q=11 k=5 D=15 Dmodk=0 classes=575 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=0s
+SUMMARY q=11 k=5 D=16 Dmodk=1 classes=696 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=0s
+SUMMARY q=11 k=5 D=20 Dmodk=0 classes=1350 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=0s
+SUMMARY q=11 k=5 D=21 Dmodk=1 classes=1561 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=0s
+SUMMARY q=11 k=5 D=25 Dmodk=0 classes=2625 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=0s
+SUMMARY q=11 k=5 D=26 Dmodk=1 classes=2951 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=1s
+SUMMARY q=11 k=5 D=30 Dmodk=0 classes=4525 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=0s
+SUMMARY q=11 k=5 D=31 Dmodk=1 classes=4991 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=0s
+SUMMARY q=11 k=5 D=35 Dmodk=0 classes=7175 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=0s
+SUMMARY q=11 k=5 D=36 Dmodk=1 classes=7806 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=0s
+SUMMARY q=11 k=5 D=40 Dmodk=0 classes=10700 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=0s
+SUMMARY q=11 k=5 D=41 Dmodk=1 classes=11521 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=0s
+SUMMARY q=11 k=5 D=45 Dmodk=0 classes=15225 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=0s
+SUMMARY q=11 k=5 D=46 Dmodk=1 classes=16261 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=0s
+SUMMARY q=11 k=5 D=50 Dmodk=0 classes=20875 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=0s
+SUMMARY q=11 k=5 D=51 Dmodk=1 classes=22151 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=0s
+SUMMARY q=11 k=5 D=55 Dmodk=0 classes=27775 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=0s
+SUMMARY q=11 k=5 D=56 Dmodk=1 classes=29316 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=0s
+SUMMARY q=11 k=5 D=60 Dmodk=0 classes=36050 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=0s
+SUMMARY q=11 k=5 D=61 Dmodk=1 classes=37881 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=0s
+SUMMARY q=11 k=5 D=65 Dmodk=0 classes=45825 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=0s
+SUMMARY q=11 k=5 D=66 Dmodk=1 classes=47971 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=0s
+SUMMARY q=11 k=5 D=70 Dmodk=0 classes=57225 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=0s
+SUMMARY q=11 k=5 D=71 Dmodk=1 classes=59711 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=0s
+SUMMARY q=11 k=5 D=75 Dmodk=0 classes=70375 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=1s
+SUMMARY q=11 k=5 D=76 Dmodk=1 classes=73226 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=0s
+SUMMARY q=11 k=5 D=80 Dmodk=0 classes=85400 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=0s
+SUMMARY q=11 k=5 D=81 Dmodk=1 classes=88641 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=0s
+SUMMARY q=11 k=5 D=85 Dmodk=0 classes=102425 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=0s
+SUMMARY q=11 k=5 D=86 Dmodk=1 classes=106081 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=0s
+SUMMARY q=11 k=5 D=90 Dmodk=0 classes=121575 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=1s
+SUMMARY q=11 k=5 D=91 Dmodk=1 classes=125671 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=0s
+SUMMARY q=11 k=5 D=95 Dmodk=0 classes=142975 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=0s
+SUMMARY q=11 k=5 D=96 Dmodk=1 classes=147536 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=1s
+SUMMARY q=11 k=5 D=100 Dmodk=0 classes=166750 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=4s
+SUMMARY q=11 k=5 D=101 Dmodk=1 classes=171801 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=5s
+SUMMARY q=11 k=5 D=105 Dmodk=0 classes=193025 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=1s
+SUMMARY q=11 k=5 D=106 Dmodk=1 classes=198591 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=0s
+SUMMARY q=11 k=5 D=110 Dmodk=0 classes=221925 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=0s
+SUMMARY q=11 k=5 D=111 Dmodk=1 classes=228031 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=0s
+SUMMARY q=11 k=5 D=115 Dmodk=0 classes=253575 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=0s
+SUMMARY q=11 k=5 D=116 Dmodk=1 classes=260246 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=1s
+SUMMARY q=11 k=5 D=120 Dmodk=0 classes=288100 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=0s
+SUMMARY q=11 k=5 D=121 Dmodk=1 classes=295361 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=0s
+SUMMARY q=11 k=5 D=125 Dmodk=0 classes=325625 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=1s
+SUMMARY q=11 k=5 D=126 Dmodk=1 classes=333501 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=1s
+SUMMARY q=11 k=5 D=130 Dmodk=0 classes=366275 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=0s
+SUMMARY q=11 k=5 D=131 Dmodk=1 classes=374791 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=1s
+SUMMARY q=11 k=5 D=135 Dmodk=0 classes=410175 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=1s
+SUMMARY q=11 k=5 D=136 Dmodk=1 classes=419356 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=6s
+SUMMARY q=11 k=5 D=140 Dmodk=0 classes=457450 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=3s
+SUMMARY q=11 k=5 D=141 Dmodk=1 classes=467321 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=2s
+SUMMARY q=11 k=5 D=145 Dmodk=0 classes=508225 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=1s
+SUMMARY q=11 k=5 D=146 Dmodk=1 classes=518811 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=0s
+SUMMARY q=11 k=5 D=150 Dmodk=0 classes=562625 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=2s
+SUMMARY q=11 k=5 D=151 Dmodk=1 classes=573951 collisions=0  (index j <-> class 2^j mod q: 1 2 4 3 5) time=0s
+SUMMARY q=13 k=6 D=6 Dmodk=0 classes=79 collisions=0  (index j <-> class 2^j mod q: 1 2 4 5 3 6) time=0s
+SUMMARY q=13 k=6 D=7 Dmodk=1 classes=131 collisions=0  (index j <-> class 2^j mod q: 1 2 4 5 3 6) time=0s
+SUMMARY q=13 k=6 D=12 Dmodk=0 classes=958 collisions=0  (index j <-> class 2^j mod q: 1 2 4 5 3 6) time=0s
+SUMMARY q=13 k=6 D=13 Dmodk=1 classes=1296 collisions=0  (index j <-> class 2^j mod q: 1 2 4 5 3 6) time=0s
+SUMMARY q=13 k=6 D=18 Dmodk=0 classes=4582 collisions=0  (index j <-> class 2^j mod q: 1 2 4 5 3 6) time=0s
+SUMMARY q=13 k=6 D=19 Dmodk=1 classes=5656 collisions=0  (index j <-> class 2^j mod q: 1 2 4 5 3 6) time=0s
+SUMMARY q=13 k=6 D=24 Dmodk=0 classes=14191 collisions=0  (index j <-> class 2^j mod q: 1 2 4 5 3 6) time=0s
+SUMMARY q=13 k=6 D=25 Dmodk=1 classes=16667 collisions=0  (index j <-> class 2^j mod q: 1 2 4 5 3 6) time=0s
+SUMMARY q=13 k=6 D=30 Dmodk=0 classes=34321 collisions=0  (index j <-> class 2^j mod q: 1 2 4 5 3 6) time=0s
+SUMMARY q=13 k=6 D=31 Dmodk=1 classes=39081 collisions=0  (index j <-> class 2^j mod q: 1 2 4 5 3 6) time=0s
+SUMMARY q=13 k=6 D=36 Dmodk=0 classes=70804 collisions=0  (index j <-> class 2^j mod q: 1 2 4 5 3 6) time=0s
+SUMMARY q=13 k=6 D=37 Dmodk=1 classes=78946 collisions=0  (index j <-> class 2^j mod q: 1 2 4 5 3 6) time=0s
+SUMMARY q=13 k=6 D=42 Dmodk=0 classes=130768 collisions=0  (index j <-> class 2^j mod q: 1 2 4 5 3 6) time=0s
+SUMMARY q=13 k=6 D=43 Dmodk=1 classes=143606 collisions=0  (index j <-> class 2^j mod q: 1 2 4 5 3 6) time=1s
+SUMMARY q=13 k=6 D=48 Dmodk=0 classes=222637 collisions=0  (index j <-> class 2^j mod q: 1 2 4 5 3 6) time=1s
+SUMMARY q=13 k=6 D=49 Dmodk=1 classes=241701 collisions=0  (index j <-> class 2^j mod q: 1 2 4 5 3 6) time=0s
+SUMMARY q=13 k=6 D=54 Dmodk=0 classes=356131 collisions=0  (index j <-> class 2^j mod q: 1 2 4 5 3 6) time=1s
+SUMMARY q=13 k=6 D=55 Dmodk=1 classes=383167 collisions=0  (index j <-> class 2^j mod q: 1 2 4 5 3 6) time=0s
+SUMMARY q=13 k=6 D=60 Dmodk=0 classes=542266 collisions=0  (index j <-> class 2^j mod q: 1 2 4 5 3 6) time=1s
+SUMMARY q=13 k=6 D=61 Dmodk=1 classes=579236 collisions=0  (index j <-> class 2^j mod q: 1 2 4 5 3 6) time=2s
+SUMMARY q=17 k=8 D=8 Dmodk=0 classes=809 collisions=0  (index j <-> class 3^j mod q: 1 3 8 7 4 5 2 6) time=0s
+SUMMARY q=17 k=8 D=9 Dmodk=1 classes=1429 collisions=0  (index j <-> class 3^j mod q: 1 3 8 7 4 5 2 6) time=0s
+SUMMARY q=17 k=8 D=16 Dmodk=0 classes=29857 collisions=0  (index j <-> class 3^j mod q: 1 3 8 7 4 5 2 6) time=0s
+SUMMARY q=17 k=8 D=17 Dmodk=1 classes=41833 collisions=0  (index j <-> class 3^j mod q: 1 3 8 7 4 5 2 6) time=0s
+SUMMARY q=17 k=8 D=24 Dmodk=0 classes=298089 collisions=0  (index j <-> class 3^j mod q: 1 3 8 7 4 5 2 6) time=1s
+SUMMARY q=17 k=8 D=25 Dmodk=1 classes=377469 collisions=0  (index j <-> class 3^j mod q: 1 3 8 7 4 5 2 6) time=1s
+SUMMARY q=17 k=8 D=32 Dmodk=0 classes=1593985 collisions=0  (index j <-> class 3^j mod q: 1 3 8 7 4 5 2 6) time=8s
+SUMMARY q=17 k=8 D=33 Dmodk=1 classes=1909713 collisions=0  (index j <-> class 3^j mod q: 1 3 8 7 4 5 2 6) time=8s
+SUMMARY q=19 k=9 D=9 Dmodk=0 classes=2703 collisions=0  (index j <-> class 2^j mod q: 1 2 4 8 3 6 7 5 9) time=0s
+SUMMARY q=19 k=9 D=10 Dmodk=1 classes=4861 collisions=0  (index j <-> class 2^j mod q: 1 2 4 8 3 6 7 5 9) time=0s
+SUMMARY q=19 k=9 D=18 Dmodk=0 classes=170889 collisions=0  (index j <-> class 2^j mod q: 1 2 4 8 3 6 7 5 9) time=1s
+SUMMARY q=19 k=9 D=19 Dmodk=1 classes=241813 collisions=0  (index j <-> class 2^j mod q: 1 2 4 8 3 6 7 5 9) time=1s
+SUMMARY q=19 k=9 D=27 Dmodk=0 classes=2441511 collisions=0  (index j <-> class 2^j mod q: 1 2 4 8 3 6 7 5 9) time=15s
+SUMMARY q=19 k=9 D=28 Dmodk=1 classes=3115585 collisions=0  (index j <-> class 2^j mod q: 1 2 4 8 3 6 7 5 9) time=14s
+SUMMARY q=23 k=11 D=11 Dmodk=0 classes=32065 collisions=1  (index j <-> class 5^j mod q: 1 5 2 10 4 3 8 6 7 11 9) time=0s
+SUMMARY q=23 k=11 D=12 Dmodk=1 classes=58785 collisions=0  (index j <-> class 5^j mod q: 1 5 2 10 4 3 8 6 7 11 9) time=0s
+SUMMARY q=23 k=11 D=22 Dmodk=0 classes=5832684 collisions=0  (index j <-> class 5^j mod q: 1 5 2 10 4 3 8 6 7 11 9) time=42s
+SUMMARY q=23 k=11 D=23 Dmodk=1 classes=8355854 collisions=0  (index j <-> class 5^j mod q: 1 5 2 10 4 3 8 6 7 11 9) time=52s
+SUMMARY q=29 k=14 D=14 Dmodk=0 classes=1432859 collisions=0  (index j <-> class 2^j mod q: 1 2 4 8 13 3 6 12 5 10 9 11 7 14) time=12s
+SUMMARY q=29 k=14 D=15 Dmodk=1 classes=2674439 collisions=0  (index j <-> class 2^j mod q: 1 2 4 8 13 3 6 12 5 10 9 11 7 14) time=19s
+SUMMARY q=31 k=15 D=15 Dmodk=0 classes=5170603 collisions=0  (index j <-> class 3^j mod q: 1 3 9 4 12 5 15 14 11 2 6 13 8 7 10) time=41s
+SUMMARY q=31 k=15 D=16 Dmodk=1 classes=9694844 collisions=0  (index j <-> class 3^j mod q: 1 3 9 4 12 5 15 14 11 2 6 13 8 7 10) time=70s
+DONE
