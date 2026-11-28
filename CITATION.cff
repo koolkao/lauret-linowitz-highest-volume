@@ -4,7 +4,7 @@ title: "Highest-volume isospectral spherical space forms: a proof of the Lauret-
 authors:
   - family-names: Kao
     given-names: Ming-Chih
-    affiliation: Stanford University
+    orcid: "https://orcid.org/0000-0001-7274-9430"
 type: software
 abstract: >-
   v0.2.0: positive answer to Lauret-Linowitz Question 4.10 (an order-50 lens pair at n = 19); the residue 0 is not rigid (order 23, n = 22); non-cyclic groups of order <= 66 never carry highest-volume isospectral pairs; the conjecture holds for every even n, and with Theorem B for every n >= 3.

@@ -5,7 +5,7 @@
   "creators": [
     {
       "name": "Kao, Ming-Chih",
-      "affiliation": "Stanford University"
+      "orcid": "0000-0001-7274-9430"
     }
   ],
   "description": "v0.2.0. Lauret–Linowitz (New York J. Math. 30 (2024)) conjecture that the largest-volume isospectral non-isometric pairs of (2n−1)-dimensional spherical space forms are lens spaces, and ask (Question 4.10) whether isospectral non-isometric lens spaces of order q exist with n ≡ −1 mod φ(q)/2. New: (i) a positive answer to Question 4.10 — two isospectral non-isometric lens spaces of order 50 in dimension 37 (n = 19 ≡ −1 mod 10); (ii) the residue n ≡ 0 is not rigid (order 23, n = 22); (iii) Theorem D: a non-cyclic group of order ≤ 66 never carries a highest-volume isospectral pair (cyclic reduction lemma); (iv) Theorem E: the conjecture holds for every even n; (v) Main Theorem: with Theorem B and (i), the conjecture holds for every n ≥ 3. Earlier (v0.1): staircase lens pairs (Theorem A, core identity Lean-checked), a parity bound for odd n (Theorem B), and the conjecture for odd n except possibly n > e^998000 (all n under GRH). Preliminary: paper proofs with exact computer checks. Text and code written by Claude Code agents directed by the author, who is responsible for the work.",
