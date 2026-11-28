@@ -1,6 +1,6 @@
 # Highest-volume isospectral spherical space forms: a proof of the Lauret–Linowitz conjecture (all n ≥ 3) and a positive answer to Lauret–Linowitz Question 4.10
 
-Version 0.2.2 (preliminary), 28 Nov 2026 (v0.1.x: Theorems A–C; v0.2.0 adds §§5–8). Paper proofs plus computer checks (scripts and run logs in `code/`, Lean in `lean/`).
+Version 0.3.0 (preliminary), 28 Nov 2026 (v0.1.x: Theorems A–C; v0.2.0 adds §§5–8; v0.3.0 adds §5.1: Question 4.10 at prime order). Paper proofs plus computer checks (scripts and run logs in `code/`, Lean in `lean/`).
 
 ## 0. Setting and the questions
 
@@ -38,10 +38,14 @@ n ≡ −1 (mod φ(q)/2)? (Their computations suggest not.)
   ≥ (2p + 1)p², p the least prime factor of n (≥ 63 always).
 * **New in v0.2.0.** Proposition 5.1: an isospectral non-isometric pair of order 23 at n = 22 ≡ 0 (mod 11), so
   the residue 0 is not rigid; Proposition 5.2: an order-50 pair at n = 19 ≡ −1 (mod 10), **a positive answer to
-  [LL24, Question 4.10]** (for prime q ≤ 31 our exact searches still find no such pairs). Theorem D:
+  [LL24, Question 4.10]** (for prime q ≤ 37 our exact searches still find no such pairs; §5.1). Theorem D:
   non-cyclic groups of order ≤ 66 never carry highest-volume isospectral pairs (cyclic reduction lemma).
   **Theorem E: the conjecture holds for every even n.** **Main Theorem (§8): with Theorem B and Proposition 5.2
   (which covers the odd n ≡ −1 mod 32760 left by the staircase), the conjecture holds for every n ≥ 3.**
+* **New in v0.3.0 (§5.1).** Lemma 5.3: isospectral lens spaces have the same maximal multiplicity (so the searches
+  need no equal-max restriction). Proposition 5.4: subfield lifts, which explain all prime-order collisions found with
+  D > k except q = 23. Proposition 5.6: no relative collisions over subfields of index 2. Extended prime-order searches
+  (q ≤ 37) and complete small cases (orders 11, 13, 17) of Question 4.10. Prime-order Question 4.10 remains open.
 * Theorem C (v0.1): the conjecture holds for all 3 ≤ n ≤ 1439 (new: n = 144, by an order-23 pair; n = 935 follows from
   Theorem B together with LL24's order-≤ 64 lens search, and we give an explicit order-29 witness); for every odd n except
   possibly some n with least prime factor > 10^6 and n + 1 divisible by every prime below 10^6 (so n > e^{998000});
@@ -228,8 +232,8 @@ disjoint, so isospectrality means equality level by level, and each level e ≥ 
 with (ℤ/e)^×/±1 in place of G (deficits pushed forward mod e, clearing exponent R·φ(q)/φ(e)); levels with
 φ(e) ≤ 2 agree automatically for spaces of the same dimension. By (1.1) a lens pair at n corresponds to a
 collision T(a) = T(a′) (all levels) in degree D = k·R − n ≡ −n (mod k) with a common clearing exponent R. The
-searches below use R = max N = max N′ (min a = min a′ = 0); pairs with max N ≠ max N′ (possible only if the leading
-pole coefficients cancel) are outside their scope. This affects only the scope of the negative search results.
+searches below use R = max N = max N′ (min a = min a′ = 0). By Lemma 5.3 below (new in v0.3.0) this is no
+restriction: isospectral lens spaces always have max N = max N′.
 
 **Proposition 5.1 (the class n ≡ 0 is not rigid).** For q = 23 (k = 11) the lens spaces
 L(23; 1,1,1,2,2,3,3,5,5,5,6,6,7,7,8,8,9,9,10,10,11,11) and L(23; 1,1,1,2,3,3,4,5,5,5,6,6,6,7,7,8,8,9,9,10,10,11)
@@ -264,7 +268,7 @@ The search found further Question 4.10 pairs of order 50 (D = 11: n = 19, 29; D 
 other q in the ranges below; in particular none for prime q. So the "curious fact" behind Question 4.10 holds in
 our prime-q ranges but fails for composite q = 50, and it fails for the residue 0 already at the prime q = 23. Composite orders behave the same way:
 the search below finds isospectral non-isometric lens spaces at n ≡ 0 (mod φ(q)/2) for q = 27 (n = 18), 28 (n = 6),
-32 (n = 8), 35 (n = 24), 36 (n = 6), 40, 44, 45, 46, 48, 54, 60, all re-checked exactly (csearch/verify.py → code/exact.py).
+32 (n = 8), 35 (n = 12), 36 (n = 12), 40, 44, 45, 46, 48, 54, 60, all re-checked exactly (csearch/verify.py → code/exact.py).
 
 **Search (C, `csearch/lenscol.c` for prime q, `csearch/lenscolg.c` for all q).** All deficits a with
 min a = 0 and |a| = D up to the unit action, fingerprinted by T_e(a)(t_0) mod three primes p ≡ 1 (mod q) near
@@ -282,10 +286,114 @@ D = 16, 9.7·10^6 orbits, 70 s).
 | 29, 31 | 14, 15 | D ≤ 15, 16 | none | none |
 | composite 15–60 (25 values, see sweepg.log) | | D up to a size cap (≥ 12) | **q = 50** (D = 11, 21; Prop. 5.2); none otherwise | q = 27, 28, 32, 35, 36, 40, 44, 45, 46, 48, 54, 60 |
 
-Scope: "none" means no pair among lens spaces with equal maximal multiplicity max N = max N′ whose deficit degree
-D = k·max N − n is in the range checked (composite orders not in the sweep, e.g. 25, were not searched); this
-is evidence, not a proof, of Question 4.10 for these q. (The v0.1 floating-point table is superseded; the new
-search is exact up to the stated scope.)
+Scope: "none" means no pair whose deficit degree D = k·max N − n is in the range checked (composite orders not in
+the sweep, e.g. 25, were not searched). Since v0.3.0 the earlier restriction to equal maximal multiplicities is
+removed by Lemma 5.3. This is evidence, not a proof, of rigidity at n ≡ −1 for these prime q. The v0.3.0 searches
+(§5.1) extend the prime-q ranges.
+
+### 5.1 New in v0.3.0: Question 4.10 at prime order
+
+**Lemma 5.3 (the maximal multiplicity is a spectral invariant).** Let q ≥ 3 and let L = L(q; s), L′ = L(q; s′) be
+isospectral lens spaces, with multiplicity functions N, N′ on (ℤ/q)^×/{±1}. Then max N = max N′.
+
+*Proof.* Consider the top level e = q. Write G_q = (ℤ/q)^×/{±1}, c_u = 2cos(2πu/q) (u ∈ G_q represented in
+[1, q/2]), Ψ_q(t) = Π_u (t − c_u) (the minimal polynomial of c_1 = 2cos(2π/q)), and T_q(a) = Σ_{h∈G_q} Π_u (t − c_{hu})^{a(u)}
+(for prime q this is (1.1)). By level separation (§5, first paragraph; for prime q, §1: each level sum is a rational function vanishing at ∞
+whose poles are exactly at the primitive e-th roots of unity, so it is determined by its principal parts and
+F = F′ forces equality level by level), isospectrality gives
+T_q(R𝟙 − N) = T_q(R𝟙 − N′) for every R ≥ max(max N, max N′). Suppose R := max N > R′ := max N′. Then a = R𝟙 − N has
+min a = 0, while a′ = R𝟙 − N′ = m𝟙 + b with m = R − R′ ≥ 1, so T_q(a′) = Ψ_q^m T_q(b) and Ψ_q | T_q(a), i.e.
+T_q(a)(c_1) = 0. But in the embedding ℝ ⊃ ℚ(c_1), c_1 = 2cos(2π/q) > c_u for every u ≠ 1 in G_q, so
+
+  T_q(a)(c_1) = Σ_{h ∈ G_q} Π_u (c_1 − c_{hu})^{a(u)}
+
+is a sum of terms that are 0 (when a(h^{−1}) > 0, from the factor u = h^{−1}) or strictly positive (when
+a(h^{−1}) = 0); the term with a(h^{−1}) = 0 exists because min a = 0. Hence T_q(a)(c_1) > 0, a contradiction. ∎
+
+Equivalently: the pole of Ikeda's generating function at z = e^{2πi/q} has order exactly max N; the leading Laurent
+coefficients of the terms of maximal order have a common argument and cannot cancel. (This positivity argument was
+suggested by the Fable and Gemini 4 Neon brainstorms, `csearch/v030/brainstorm-*.md`, and checked by us. We did not
+find it stated in [Ik80c], [LL24] or [AL25], but it is elementary and may be folklore.) The fingerprint search below also
+tests T(a)(c_1) ≡ 0 independently and never finds it, as the lemma predicts.
+
+**Proposition 5.4 (subfield lift).** Let q be prime, H ≤ G a subgroup of order h (so h | k), K^H its fixed field and
+T_H(a) = Tr_{K/K^H} Π_g (t − c_g)^{a_g} = Σ_{s∈H} Π_g (t − c_{sg})^{a_g}. If T_H(a) = T_H(a′) and f: G → ℤ_{≥0} is
+constant on H-cosets, then T(a + f) = T(a′ + f). Here |f| ∈ hℤ, so the degree D = |a| + |f| runs over |a| + hℤ_{≥0}.
+
+*Proof.* Π_f = Π_g (t − c_g)^{f_g} is fixed by every s ∈ H (s(Π_f) = Π_g (t − c_g)^{f(s^{−1}g)} = Π_f), so
+T(a + f) = Tr_{K^H/ℚ}(Π_f · T_H(a)) by transitivity of the trace, and likewise for a′. ∎
+
+Lifts explain all collisions with D > k that the searches find for prime q (the q = 23 pair has D = k): for q = 17 the pairs at D = 10, 14, 18, 22
+are all lifts (by multiples of the indicator of the non-square coset) of relative collisions over ℚ(√17) (h = 4) of
+degree 6, or of degree 2 with a′ = u·a for a unit u ∉ H (`csearch/v030/q17_lifts.py`, `q17_lifts.out`); the latter
+shows that relative collisions inside one G-orbit matter: their lifts need not be isometric. Example (exact,
+csearch/v030/lift_test.out): for q = 41, h = 5, the relative collision a = δ_{12} + δ_{13} + δ_{16},
+a′ = δ_8 + δ_{12} + δ_{17} (log indices for the primitive root 6, as in `lensfp.c`) lifts to isospectral non-isometric
+pairs at D = 13 and D = 18 (n = 47, 42), checked by code/exact.py on all levels. Since h | k, a lift reaches
+D ≡ 1 (mod k) (Question 4.10) only from a relative collision with |a| ≡ 1 (mod h).
+
+Call an absolute collision *primitive* if it is not such a lift (from any 1 < h < k).
+
+**Corollary 5.5 (where a prime-order answer to Question 4.10 must come from; a dichotomy by definition).** A prime-order pair at n ≡ −1 (mod k)
+is either a lift (Prop. 5.4) of a relative collision (T_H(a) = T_H(a′) with a′ not in the H-orbit of a; a′ may lie in
+the G-orbit of a, since then a + f and a′ + f need not be isometric) of degree ≡ 1 (mod h) over some proper subfield K^H ⊋ ℚ
+(h | k, 1 < h < k; by Proposition 5.6, h ≥ 3), or a primitive absolute collision at D ≡ 1 (mod k), D ≥ k + 1. (Relative collisions over K itself,
+h = 1, are trivial by unique factorization.)
+
+**Proposition 5.6 (no relative collisions for h = 2).** Let q be prime and H = {1, s} ≤ G of order 2. If
+T_H(a) = T_H(a′), then a′ ∈ {a, s·a}.
+
+*Proof.* (Fable brainstorm, `csearch/v030/brainstorm-fable-relative.md`; checked by us.) First, a and a′ have the
+same sum b_O on every H-coset O: the t^{|a|−1} coefficient of T_H(a) is −Σ_O b_O τ_O with τ_O = Σ_{g∈O} c_g, and the
+c_g (g ∈ G) are linearly independent over ℚ (they have disjoint supports in the basis ξ, …, ξ^{q−1} of ℚ(ξ)), so the τ_O
+are too. (This holds for every H.) Hence the norms agree: P·sP = Π_O Q_O^{b_O} = P′·sP′, where P = Π_g (t − c_g)^{a_g},
+P′ likewise and Q_O = Π_{g∈O}(t − c_g). With P + sP = P′ + sP′,
+
+  (P − P′)(P − sP′) = P² − P(P′ + sP′) + P′·sP′ = P² − P(P + sP) + P·sP = 0,
+
+so P = P′ or P = sP′ in the domain K[t], and unique factorization gives a′ = a or a′ = s·a. ∎
+
+So for h = 2 the relative route of Corollary 5.5 is closed by proof, not only by search; for h ≥ 3 the argument fails
+(the intermediate symmetric functions of the H-conjugates of P are not determined by the coset sums), and residues
+other than 0 and 1 (mod h) do occur for some h ≥ 4 (examples below; for h = 3 none was found).
+
+**Lean (v0.3.0).** `lean/PoleOrder.lean` formalizes the elementary cores: `cos_gap` (2cos(2πu/q) < 2cos(2π/q) for
+1 < u ≤ q/2), `sum_pos` (the positivity step of Lemma 5.3 for real numbers c with a strict maximum at i₀) and
+`quad_rigid` (x + y = x′ + y′, xy = x′y′ in a domain ⇒ x = x′ or x = y′, the last step of Proposition 5.6). It compiles
+on the pinned Mathlib (Lean v4.33.1) with axioms propext, Classical.choice, Quot.sound (`lean/AXIOMS-LOG-v0.3.0.txt`).
+Not formalized: Ikeda's criterion, level separation, the trace and coset-sum arguments.
+
+**Searches (v0.3.0; `csearch/v030/`).** `lensfp.c` (OpenMP C; two primes p < 2^31, p ≡ 1 mod q, 62-bit keys; canonical
+necklaces with prefix pruning; orbit counts agree with `lenscol.c`, and it reproduces every known collision) and
+`lensrel.c` (relative traces) give:
+
+| q | k | absolute collisions at D ≡ 1 (mod k), new range | result |
+|---|---|---|---|
+| 11 | 5 | 156 ≤ D ≤ 251 | none |
+| 13 | 6 | 67 ≤ D ≤ 121 | none |
+| 17 | 8 | 41 ≤ D ≤ 73 | none |
+| 19 | 9 | D = 37, 46, 55 | none |
+| 23 | 11 | D = 34 | none |
+| 29 | 14 | D = 29 (1.82·10^9 orbits) | none |
+| 37 | 18 | D = 19 (4.78·10^8 orbits) | none |
+
+Relative collisions of degree ≡ 1 (mod h), including those with a′ in the G-orbit of a (`relscan.py`: for every
+prime q ≤ 449 and every divisor 2 ≤ h < k of k, degrees h + 1, 2h + 1, … while at most 10^6 vectors; logs
+`relscan.log` (with rotation pairs) and `relscan_part0.log` (q = 13, 17, cap 2·10^7); the exact (q, h, degree) list is
+`relscan_coverage.txt`): none. With this cap, h ≥ 3 was reached only for q ≤ 181, mostly only at degree h + 1
+(e.g. q = 37, h = 9: degree 10; q = 41, h = 5: degree 6; q = 13, h = 3: degrees ≤ 58), and some pairs (q, h)
+not at all (e.g. q = 41, h = 10); for q > 181 only h = 2 was run, which Proposition 5.6 settles anyway (those rows
+serve as a check of the code). In contrast, relative collisions at other residues (mod h) are plentiful for larger h (e.g. q = 29, h = 7: degrees 2–5 and 9–12; q = 41, h = 10: 2–6 and 8), mirroring the staircase (`relall_residues.log`, all degrees 2–12 for (q, h) = (17, 4), (29, 7), (41, 5), (41, 10)).
+So at every level the searches see the same pattern: residue 1 is rigid in the searched ranges, and the residue 0
+(mod k) collision at q = 23 is the only collision at a residue 0 or 1 that is not a lift.
+
+**Complete small cases.** Combining Lemma 5.3 with the ranges: a pair of order q at n = mk − 1 has R = max N ∈ [m, n]
+and D = k(R − m) + 1 ≤ k(n − m) + 1. Hence there are **no isospectral non-isometric lens spaces of order 11 with
+n ≡ 4 (mod 5), n ≤ 59, of order 13 with n ≡ 5 (mod 6), n ≤ 23, or of order 17 with n = 7** (all cases searched).
+
+**Status of Question 4.10 at prime q.** Open. A proof would have to explain residue 1 at every level h | k; a
+counterexample would be a primitive collision at D ≥ k + 1 or a residue-1 relative collision, both absent from the
+searches above.
 
 ## 6. Theorem D: non-cyclic groups of order ≤ 66 never give highest-volume pairs
 

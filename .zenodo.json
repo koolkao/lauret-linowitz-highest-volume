@@ -1,14 +1,14 @@
 {
   "title": "Highest-volume isospectral spherical space forms: a proof of the Lauret–Linowitz conjecture and a positive answer to their Question 4.10 (preliminary)",
   "upload_type": "software",
-  "version": "0.2.2",
+  "version": "0.3.0",
   "creators": [
     {
       "name": "Kao, Ming-Chih",
       "orcid": "0000-0001-7274-9430"
     }
   ],
-  "description": "v0.2.0. Lauret–Linowitz (New York J. Math. 30 (2024)) conjecture that the largest-volume isospectral non-isometric pairs of (2n−1)-dimensional spherical space forms are lens spaces, and ask (Question 4.10) whether isospectral non-isometric lens spaces of order q exist with n ≡ −1 mod φ(q)/2. New: (i) a positive answer to Question 4.10 — two isospectral non-isometric lens spaces of order 50 in dimension 37 (n = 19 ≡ −1 mod 10); (ii) the residue n ≡ 0 is not rigid (order 23, n = 22); (iii) Theorem D: a non-cyclic group of order ≤ 66 never carries a highest-volume isospectral pair (cyclic reduction lemma); (iv) Theorem E: the conjecture holds for every even n; (v) Main Theorem: with Theorem B and (i), the conjecture holds for every n ≥ 3. Earlier (v0.1): staircase lens pairs (Theorem A, core identity Lean-checked), a parity bound for odd n (Theorem B), and the conjecture for odd n except possibly n > e^998000 (all n under GRH). Preliminary: paper proofs with exact computer checks. Text and code written by Claude Code agents directed by the author, who is responsible for the work.",
+  "description": "v0.3.0 adds §5.1 (Question 4.10 at prime order): Lemma 5.3, the maximal multiplicity of a lens space is a spectral invariant; Proposition 5.4, subfield lifts of relative collisions, explaining the prime-order collisions above the staircase range; Proposition 5.6, no relative collisions over index-2 subfields; extended exact searches (no prime-order Question 4.10 pairs for q <= 37 in the searched ranges; complete small cases for orders 11, 13, 17). v0.2.0. Lauret–Linowitz (New York J. Math. 30 (2024)) conjecture that the largest-volume isospectral non-isometric pairs of (2n−1)-dimensional spherical space forms are lens spaces, and ask (Question 4.10) whether isospectral non-isometric lens spaces of order q exist with n ≡ −1 mod φ(q)/2. New: (i) a positive answer to Question 4.10 — two isospectral non-isometric lens spaces of order 50 in dimension 37 (n = 19 ≡ −1 mod 10); (ii) the residue n ≡ 0 is not rigid (order 23, n = 22); (iii) Theorem D: a non-cyclic group of order ≤ 66 never carries a highest-volume isospectral pair (cyclic reduction lemma); (iv) Theorem E: the conjecture holds for every even n; (v) Main Theorem: with Theorem B and (i), the conjecture holds for every n ≥ 3. Earlier (v0.1): staircase lens pairs (Theorem A, core identity Lean-checked), a parity bound for odd n (Theorem B), and the conjecture for odd n except possibly n > e^998000 (all n under GRH). Preliminary: paper proofs with exact computer checks. Text and code written by Claude Code agents directed by the author, who is responsible for the work.",
   "license": "Apache-2.0",
   "keywords": [
     "spherical space forms",

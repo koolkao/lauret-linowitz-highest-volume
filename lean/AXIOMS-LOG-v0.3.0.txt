@@ -1,0 +1,5 @@
+start 07:24:07 load { 44.95 53.80 47.41 } waited 3s
+rc=0 time=155s
+'PoleOrder.cos_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoleOrder.sum_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoleOrder.quad_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]

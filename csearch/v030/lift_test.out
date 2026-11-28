@@ -1,0 +1,2 @@
+q=41 k=20 D=13 R=3 n=47 n mod k=7: isospectral: (True, None) isometric: False n= 47 R= None
+q=41 k=20 D=18 R=3 n=42 n mod k=2: isospectral: (True, None) isometric: False n= 42 R= None
