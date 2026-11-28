@@ -1,6 +1,6 @@
 # Highest-volume isospectral spherical space forms: a proof of the Lauret–Linowitz conjecture (all n ≥ 3) and a positive answer to Lauret–Linowitz Question 4.10
 
-Version 0.3.0 (preliminary), 28 Nov 2026 (v0.1.x: Theorems A–C; v0.2.0 adds §§5–8; v0.3.0 adds §5.1: Question 4.10 at prime order). Paper proofs plus computer checks (scripts and run logs in `code/`, Lean in `lean/`).
+Version 0.3.1 (preliminary), 28 Nov 2026 (v0.1.x: Theorems A–C; v0.2.0 adds §§5–8; v0.3.0 adds §5.1: Question 4.10 at prime order; v0.3.1: q = 41 search, h = 3 data, Lean for Lemma 6.3(c)). Paper proofs plus computer checks (scripts and run logs in `code/`, Lean in `lean/`).
 
 ## 0. Setting and the questions
 
@@ -38,14 +38,14 @@ n ≡ −1 (mod φ(q)/2)? (Their computations suggest not.)
   ≥ (2p + 1)p², p the least prime factor of n (≥ 63 always).
 * **New in v0.2.0.** Proposition 5.1: an isospectral non-isometric pair of order 23 at n = 22 ≡ 0 (mod 11), so
   the residue 0 is not rigid; Proposition 5.2: an order-50 pair at n = 19 ≡ −1 (mod 10), **a positive answer to
-  [LL24, Question 4.10]** (for prime q ≤ 37 our exact searches still find no such pairs; §5.1). Theorem D:
+  [LL24, Question 4.10]** (for prime q ≤ 41 our exact searches still find no such pairs; §5.1). Theorem D:
   non-cyclic groups of order ≤ 66 never carry highest-volume isospectral pairs (cyclic reduction lemma).
   **Theorem E: the conjecture holds for every even n.** **Main Theorem (§8): with Theorem B and Proposition 5.2
   (which covers the odd n ≡ −1 mod 32760 left by the staircase), the conjecture holds for every n ≥ 3.**
 * **New in v0.3.0 (§5.1).** Lemma 5.3: isospectral lens spaces have the same maximal multiplicity (so the searches
   need no equal-max restriction). Proposition 5.4: subfield lifts, which explain all prime-order collisions found with
   D > k except q = 23. Proposition 5.6: no relative collisions over subfields of index 2. Extended prime-order searches
-  (q ≤ 37) and complete small cases (orders 11, 13, 17) of Question 4.10. Prime-order Question 4.10 remains open.
+  (q ≤ 41) and complete small cases (orders 11, 13, 17) of Question 4.10. Prime-order Question 4.10 remains open.
 * Theorem C (v0.1): the conjecture holds for all 3 ≤ n ≤ 1439 (new: n = 144, by an order-23 pair; n = 935 follows from
   Theorem B together with LL24's order-≤ 64 lens search, and we give an explicit order-29 witness); for every odd n except
   possibly some n with least prime factor > 10^6 and n + 1 divisible by every prime below 10^6 (so n > e^{998000});
@@ -362,6 +362,10 @@ other than 0 and 1 (mod h) do occur for some h ≥ 4 (examples below; for h = 3 
 `quad_rigid` (x + y = x′ + y′, xy = x′y′ in a domain ⇒ x = x′ or x = y′, the last step of Proposition 5.6). It compiles
 on the pinned Mathlib (Lean v4.33.1) with axioms propext, Classical.choice, Quot.sound (`lean/AXIOMS-LOG-v0.3.0.txt`).
 Not formalized: Ikeda's criterion, level separation, the trace and coset-sum arguments.
+`lean/Dicyclic.lean` (v0.3.1) formalizes the determinant part (R2) of Lemma 6.3(c) (not R1, R3): a real N × N matrix with M² = −1 has
+N = 2j and det(1 − X·M) = (1 + X²)^j (`det_one_sub_X_smul_of_sq_neg_one`), hence for any real representation ρ of
+`QuaternionGroup m` with ρ(a m) = −1 every element `xa i` off the cyclic subgroup has det(1 − Xρ(xa i)) = (1 + X²)^j
+(`xa_detPoly`), the same for all i and all such ρ of dimension N (axioms: `lean/AXIOMS-LOG-v0.3.1-dicyclic.txt`).
 
 **Searches (v0.3.0; `csearch/v030/`).** `lensfp.c` (OpenMP C; two primes p < 2^31, p ≡ 1 mod q, 62-bit keys; canonical
 necklaces with prefix pruning; orbit counts agree with `lenscol.c`, and it reproduces every known collision) and
@@ -376,6 +380,7 @@ necklaces with prefix pruning; orbit counts agree with `lenscol.c`, and it repro
 | 23 | 11 | D = 34 | none |
 | 29 | 14 | D = 29 (1.82·10^9 orbits) | none |
 | 37 | 18 | D = 19 (4.78·10^8 orbits) | none |
+| 41 | 20 | D = 21 (6.56·10^9 orbits, 6 passes; v0.3.1) | none (4 key collisions, all accidents: they fail 3 fresh primes, `keycheck.py`, `q41keys_check.out`) |
 
 Relative collisions of degree ≡ 1 (mod h), including those with a′ in the G-orbit of a (`relscan.py`: for every
 prime q ≤ 449 and every divisor 2 ≤ h < k of k, degrees h + 1, 2h + 1, … while at most 10^6 vectors; logs
@@ -390,6 +395,16 @@ So at every level the searches see the same pattern: residue 1 is rigid in the s
 **Complete small cases.** Combining Lemma 5.3 with the ranges: a pair of order q at n = mk − 1 has R = max N ∈ [m, n]
 and D = k(R − m) + 1 ≤ k(n − m) + 1. Hence there are **no isospectral non-isometric lens spaces of order 11 with
 n ≡ 4 (mod 5), n ≤ 59, of order 13 with n ≡ 5 (mod 6), n ≤ 23, or of order 17 with n = 7** (all cases searched).
+
+**h = 3 (v0.3.1).** For h = 3 the searches find no relative collisions in the range scanned: `h3scan.log` covers every
+prime q ≤ 397 with 3 | k (k > 3) and every degree D0 ≥ 2 while at most 2·10^6 vectors (189 runs, including pairs with
+a′ in the G-orbit of a); the depth is uneven: D0 ≤ 56 (q = 13), 22 (19), 11 (31), 9 (37), 8 (43), 6 (61–73),
+5 (79–109), 4 (127–211), only 3 for q = 223–397. By the argument of Proposition 5.6, h = 3 rigidity is equivalent to e₂ being determined,
+i.e. to T_H(a) = T_H(a′) ⇒ T_H(2a) = T_H(2a′); equal trace and norm alone do not force this in a cyclic cubic
+extension, so a proof presumably must use the Chebyshev relations c_g c_h = c_{g+h} + c_{g−h}. We leave it as a conjecture:
+**Conjecture 5.7.** Let q be prime with 3 | k, k > 3, and H ≤ G the subgroup of order 3. For all a, a′: G → ℤ_{≥0},
+T_H(a) = T_H(a′) implies a′ ∈ H·a. (By Corollary 5.5 it would close the h = 3 route
+to a prime-order Question 4.10 pair; residue-1 relative collisions for h ≥ 4 and primitive collisions would remain.)
 
 **Status of Question 4.10 at prime q.** Open. A proof would have to explain residue 1 at every level h | k; a
 counterexample would be a primitive collision at D ≥ k + 1 or a residue-1 relative collision, both absent from the

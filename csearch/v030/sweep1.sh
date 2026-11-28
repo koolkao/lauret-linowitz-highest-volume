@@ -1,5 +1,5 @@
 #!/bin/zsh
-# v0.3.0 sweep (run as in sweep1.log): D ≡ 1 (mod k) for prime q (Question 4.10), collisions + zero test, 8 threads. q = 37, D = 19 was run separately (q37_D19.out); the q = 41 runs at the end were not finished for v0.3.0.
+# v0.3.0 sweep (run as in sweep1.log): D ≡ 1 (mod k) for prime q (Question 4.10), collisions + zero test, 8 threads. q = 37, D = 19 was run separately (q37_D19.out); the q = 41 runs at the end finished for v0.3.1 (4 key accidents, dismissed by keycheck.py).
 cd ${0:A:h}
 export OMP_NUM_THREADS=8
 run(){ ./lensfp "$@" | grep -E "^(PASS1|ZERO|KEY)"; }

@@ -3,7 +3,7 @@
    G = (Z/q)^x/{±1} cyclic of order k = (q-1)/2, c_g = w^g + w^{-g}.
    (A) Equal max multiplicity: L, L' isospectral <-> T(a) = T(a'), min a = min a' = 0, |a| = |a'| = D  (NOTE §1).
        Fingerprint: T(a)(t_f) mod p_f, two primes p_f < 2^31, p_f ≡ 1 mod q, random t_f -> 62-bit key.
-       Equal polynomials give equal keys, so no collision is missed; key collisions are re-checked exactly.
+       Equal polynomials give equal keys, so no collision is missed; key collisions are re-checked (exactly, or dismissed by fresh primes with keycheck.py).
    (B) Unequal max multiplicity: then T(a) = Psi^m T(b) with m >= 1 (Psi = minimal polynomial of c_1), so Psi | T(a),
        i.e. T(a)(c_1) = 0.  We test T(a)(c_1) mod p_f = 0 for both primes and print every such a ("ZERO").
        If none at degree D, no pair with unequal max multiplicities has its larger-max side at deficit degree D.

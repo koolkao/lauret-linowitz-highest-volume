@@ -1,6 +1,6 @@
 # Highest-volume isospectral spherical space forms: a proof of the Lauret–Linowitz conjecture and a positive answer to their Question 4.10 (preliminary)
 
-Version 0.3.0 (preliminary, 28 November 2026). v0.1.x: Theorems A–C. v0.2.x adds NOTE.md §§5–8. v0.3.0 adds §5.1 (Question 4.10 at prime order).
+Version 0.3.1 (preliminary, 28 November 2026). v0.1.x: Theorems A–C. v0.2.x adds NOTE.md §§5–8. v0.3.0 adds §5.1 (Question 4.10 at prime order).
 
 ## The conjecture and the question
 
@@ -16,9 +16,13 @@ spherical space forms of largest volume are lens spaces.** Their Question 4.10 a
 | Lemma 5.3 | Isospectral lens spaces (any order q) have the same maximal multiplicity: the pole of Ikeda's function at e^{2πi/q} has order max N (positivity in the real embedding). Removes the equal-max scope restriction of the searches. | paper proof; elementary core Lean-checked (`lean/PoleOrder.lean`) |
 | Proposition 5.4 | Subfield lift: a relative collision over K^H (H ≤ G of order h) plus any H-invariant f gives absolute isospectral pairs in degrees D ∈ \|a\| + hℤ. Explains every prime-order collision found with D > k (the q = 23 pair has D = k). A prime-order Question 4.10 pair is a lift of a residue-1 (mod h) relative collision or a primitive collision with D ≥ k + 1. | paper proof; lifted q = 41 pairs checked exactly |
 | Proposition 5.6 | No relative collisions over a subfield of index 2. | paper proof; core identity Lean-checked |
-| Searches | No prime-order Question 4.10 pair: q = 37 at D = 19 (4.8·10^8 orbits), q = 29 at D = 29 (1.8·10^9), deeper ranges for q ≤ 23; no residue-1 relative collisions in a bounded scan (h = 2 up to q = 449, h ≥ 3 for q ≤ 181, mostly degree h + 1). Complete: none of order 11 with n ≡ 4 (mod 5), n ≤ 59; order 13 with n ≡ 5 (mod 6), n ≤ 23; order 17 with n = 7. | exact-scope C searches (`csearch/v030/`) |
+| Searches | No prime-order Question 4.10 pair: q = 37 at D = 19 (4.8·10^8 orbits), q = 29 at D = 29 (1.8·10^9), q = 41 at D = 21 (6.6·10^9, v0.3.1), deeper ranges for q ≤ 23; no residue-1 relative collisions in a bounded scan (h = 2 up to q = 449, h ≥ 3 for q ≤ 181, mostly degree h + 1). Complete: none of order 11 with n ≡ 4 (mod 5), n ≤ 59; order 13 with n ≡ 5 (mod 6), n ≤ 23; order 17 with n = 7. | exact-scope C searches (`csearch/v030/`) |
 
 Review: a fresh Fable referee (own exact rechecks, brute-force orbit counts, reruns of the new search rows) found §5.1 OVERALL CORRECT; expository fixes applied ([reviews/fable-referee-v0.3.0-section-5.1.md](reviews/fable-referee-v0.3.0-section-5.1.md)).
+
+v0.3.1 also adds: no relative collisions for h = 3 in a bounded scan of all primes q ≤ 397 (degrees ≤ 56 at q = 13, only ≤ 3 for q ≥ 223) (Conjecture 5.7: h = 3 is rigid), and a Lean formalization of the algebraic core of the dicyclic case of the cyclic reduction lemma (`lean/Dicyclic.lean`: M² = −1 ⇒ det(1 − XM) = (1 + X²)^(N/2)).
+
+v0.3.1 review: a fresh Fable referee found the q = 41 row, the h = 3 paragraph and `lean/Dicyclic.lean` CORRECT (minor fixes applied; [reviews/fable-referee-v0.3.1.md](reviews/fable-referee-v0.3.1.md)).
 
 Prime-order Question 4.10 itself remains open.
 
@@ -32,7 +36,7 @@ Prime-order Question 4.10 itself remains open.
 | Theorem E | **The conjecture holds for every even n ≥ 4.** | paper proof + computer checks |
 | Main Theorem (§8) | **The Lauret–Linowitz conjecture holds for every n ≥ 3**: odd n by Theorem B plus the staircase pairs, and Proposition 5.2 for the residual odd n ≡ −1 (mod 32760). | paper proof + computer checks |
 
-Exact C searches (`csearch/`) found no Question 4.10 pairs for prime q ≤ 31 in the ranges searched (NOTE §5; extended to q ≤ 37 in v0.3.0).
+Exact C searches (`csearch/`) found no Question 4.10 pairs for prime q ≤ 31 in the ranges searched (NOTE §5; extended to q ≤ 41 in v0.3.0–v0.3.1).
 
 ## v0.1 results (see [NOTE.md](NOTE.md))
 
